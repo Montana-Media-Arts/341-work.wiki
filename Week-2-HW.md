@@ -2,9 +2,12 @@ Please follow the instructions in the **{ TODO: }**'s written throughout this we
 
 For this week, the main instructions are on the ["Markup & Markdown"](https://montana-media-arts.github.io/mart341-webDev/modules/week-2/markup/#hw2todo) page.
 
+**NOTE:** Please remember that you are also to continue [opening issues](https://github.com/Montana-Media-Arts/341-work/issues) in this repo when you have problems or questions throughout the week. You should also spend some time responding to your fellow classmates issues throughout the week.
+
 # Submissions
 
 ## Moles - 50
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 
 ## Dolan - 51
+- Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
