@@ -1,0 +1,20 @@
+This weeks homework has you creating and publishing you first web page. The instructions for this homework are mostly encapsilated in;
+
+- ["Your First Web Page"](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/yourFirstWebPage/)
+- ["Going Live"](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/GoingLive/)
+- ["Weekly Conclusions"](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/conclusions/)
+
+
+
+**NOTE:** Please remember that you are also to continue [opening issues](https://github.com/Montana-Media-Arts/341-work/issues) in this repo when you have problems or questions throughout the week. You should also spend some time responding to your fellow classmates issues throughout the week.
+
+There are a lot of new things this week. Please give yourself plenty of time to get this assignment done before Sunday at Midnight. Take advantage of the Issues Board and your classmates.
+
+
+# Submissions
+
+## Moles - 50
+- Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/week-03-hw)
+
+## Dolan - 51
+- Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/week-03-hw)
