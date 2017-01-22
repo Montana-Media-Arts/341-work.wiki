@@ -17,4 +17,4 @@ A big part of learning in this course is learning from each other. So share your
 - Finally, you should post questions regularly in this repo's [Issues](https://github.com/Montana-Media-Arts/341-work/issues) section. You are expected to respond to someone else's questions at least once per homework cycle. This will constitute your participation grade. 
 
 ## Resources
-Please feel free to edit the [Resources Wiki Page] with resources that others in the class might find helpful. If you do this, please also add a new issue in order to let everyone know. 
+Please feel free to edit the [Resources Wiki Page](https://github.com/Montana-Media-Arts/341-work/wiki/Resources) with resources that others in the class might find helpful. If you do this, please also add a new issue in order to let everyone know. 
