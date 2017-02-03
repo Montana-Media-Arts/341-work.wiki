@@ -14,7 +14,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 # Submissions
 
 ## Moles - 50
-- Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/week-03-hw)
+- Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW_Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW_Examples/week-03-hw)
 
 ## Dolan - 51
-- Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/week-03-hw)
+- Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW_Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW_Examples/week-03-hw)
