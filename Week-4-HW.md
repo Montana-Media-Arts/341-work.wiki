@@ -1,0 +1,55 @@
+## Fake Recipe or Instructions Manual
+
+For the HW this week, you are either to write a recipe (don't worry, it doesn't need to be a real recipe) or instructions manual.
+
+
+To do this, you will need to;
+
+1. Create a new homework directory within your class git repo. I would suggest you label this something like `HW-4`.
+2. Create an `index.html` document to write you page to.
+
+
+You recipe should include the following:
+
+- Each of the elements from the "semantic markup elements" chapter.
+- An unordered _OR_ ordered list, _with_ nesting.
+- A Definition list.
+- A second page with a relative link to it from the first.
+    - This page could be what contains the definition list. Or could be more information about a particular technique necessary for the fake recipe.
+    - This page can either be `root/sub-directory/index.html` or `root/nameOfPage.html`.
+    - This page should link back to the "home" page.
+- A link to an external website.
+- An email link.
+
+You will also need to use the elements and techniques acquired last week to complete this assignment.
+
+Please make sure both files, `index.html` as well as your second page, get uploaded to your repository.
+
+
+
+## Technical Report
+
+In addition, as with every week, you are to include a README.md file, that will serve as your report for the week. Please remember to keep track of your progress throughout the week so that you can talk about it in this report. I would also take screenshots of your website as your develop it and include them in this report. (To do that, place them in a child directory labelled something like `imgs/`, then create relative links to them within your markdown file.)
+
+You should also discuss your experience with the [Wayback Machine via the Internet Archive](archive.org). Per the instructions from the []"Viewing Other Work" page](https://montana-media-arts.github.io/mart341-webDev/modules/week-4/ViewingOthersWork/); you are to look at two sites, discussing their first appearance, and evolution.
+
+## Instructions for Submission
+
+As with last week, you will provide a link to your GitHub HW directory, such that I can see your readme for the week, as well as the files in the directory. You will also include a direct link to your live site.
+
+----------------
+
+# Submission
+
+_Please add your submission links here._
+
+
+## Section 50
+
+- Stu Dent; [HW 4 Repo Directory](#), [Live Website](#)
+
+
+
+## Section 51
+
+- Stu Dent; [HW 4 Repo Directory](#), [Live Website](#)

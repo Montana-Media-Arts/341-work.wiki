@@ -1,4 +1,4 @@
-This weeks homework has you creating and publishing you first web page. The instructions for this homework are mostly encapsilated in;
+This weeks homework has you creating and publishing you first web page. The instructions for this homework are encapsulated in;
 
 - ["Your First Web Page"](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/yourFirstWebPage/)
 - ["Going Live"](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/GoingLive/)
