@@ -11,6 +11,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 - Stephen Round [markdown readme](https://github.com/StephenRound/341-work/blob/master/week-02-assignment)
 - Tylissa Gordon [markdown readme] (https://github.com/gordonty/341-work/tree/master/week-02-assignment)
+
 ## Dolan - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 - Scott LaForest [markdown readme](https://github.com/scottyla19/341-work/tree/master/week-02-assignment)
