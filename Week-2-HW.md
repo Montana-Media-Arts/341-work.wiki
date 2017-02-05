@@ -14,6 +14,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Tylissa Gordon [markdown readme] (https://github.com/gordonty/341-work/tree/master/week-02-assignment)
 - Katherine Cier [markdown readme](https://github.com/katecier/week-02-assignment)
 - Shanelle Parker [markdown readme] (https://github.com/shanellerparker/341-Homework/blob/master/week-02-assignment)
+
 ## Dolan - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 - Scott LaForest [markdown readme](https://github.com/scottyla19/341-work/tree/master/week-02-assignment)
