@@ -26,3 +26,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Jacob Williams [markdown readme](https://github.com/JakeTheFlare/Week-02-Assignment)
 - Micah Pengilly [markdown readme](https://github.com/mcpengilly/340-work/tree/master/week-02-assignment)
 - Haley Tatalovich [markdown readme](https://github.com/HaleyTat/341-work/tree/master/week-02-assignment)
+- Tim Kolberg [markdown readme](https://github.com/timkolberg/341-work/tree/master/week-02-assignment)
