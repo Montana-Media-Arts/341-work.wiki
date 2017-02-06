@@ -16,6 +16,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Katherine Cier [markdown readme](https://github.com/katecier/week-02-assignment)
 - Shanelle Parker [markdown readme] (https://github.com/shanellerparker/341-Homework/blob/master/week-02-assignment)
 - China Wendell [markdown readme](https://github.com/misschinatown/week02assignment) 
+- Emily Griffin [markdown readme](https://github.com/egriffin2/341-work/tree/master/week%20-2-assignment)
 
 ## Dolan - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
