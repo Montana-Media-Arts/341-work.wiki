@@ -7,6 +7,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 # Submissions
 - Kaylin Behunin [markdown readme](https://github.com/KaylinKeya/week-02-assignment)
 - Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
+- Sean Weber [markdown readme] (https://github.com/sweber20/191/commit/be05d6e2f9d17ba8e900a8fca66fd299e7a506fd)
 
 ## Moles - 50
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
