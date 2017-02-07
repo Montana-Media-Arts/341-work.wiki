@@ -31,3 +31,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Haley Tatalovich [markdown readme](https://github.com/HaleyTat/341-work/tree/master/week-02-assignment)
 - Tim Kolberg [markdown readme](https://github.com/timkolberg/341-work/tree/master/week-02-assignment)
 - Alyssa Blank [markdown readme] (https://github.com/AlyssaBlank/341-work/tree/master/week-02-assignment)
+- Marc Lenahan [markdown readme] (https://github.com/MarcLenahan/341-work/tree/master/week-02-assignment)
