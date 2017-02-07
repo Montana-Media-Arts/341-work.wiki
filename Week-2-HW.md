@@ -20,7 +20,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Emily Griffin [markdown readme](https://github.com/egriffin2/341-work/tree/master/week%20-2-assignment)
 - Sierra Shaw   [markdown readme] (https://github.com/MistaSierra/341-work/tree/master/week-02-assignment)
 - Hyein Kang [markdown readme] (https://github.com/hyeink/341-work/tree/master/week-02-assignment)
-
+- David Cowan [markdown readme] (https://github.com/DaveCowan636/Homework-Week-2)
 ## Dolan - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 - Scott LaForest [markdown readme](https://github.com/scottyla19/341-work/tree/master/week-02-assignment)
