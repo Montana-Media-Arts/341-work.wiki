@@ -5,6 +5,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 **NOTE:** Please remember that you are also to continue [opening issues](https://github.com/Montana-Media-Arts/341-work/issues) in this repo when you have problems or questions throughout the week. You should also spend some time responding to your fellow classmates issues throughout the week.
 
 # Submissions
+- Nick Moles Example [markdown readme](https://github.com/NickMolesUM/341-work/tree/master/week-02-assignment)
 - Kaylin Behunin [markdown readme](https://github.com/KaylinKeya/week-02-assignment)
 - Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
 - Sean Weber [markdown readme] (https://github.com/sweber20/191/tree/master/HW-2)
