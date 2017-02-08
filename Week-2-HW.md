@@ -22,6 +22,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Hyein Kang [markdown readme] (https://github.com/hyeink/341-work/tree/master/week-02-assignment)
 - David Cowan [markdown readme] (https://github.com/DaveCowan636/Homework-Week-2)
 - Karli Cotton [markdown readme] (https://github.com/kccotton/Week-02-Assignment)
+- Shelby Swanson [markdown readme] (https://github.com/shelbsjean/340-work/tree/master/week-02-homework)
 
 ## Dolan - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
