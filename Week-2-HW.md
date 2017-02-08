@@ -35,3 +35,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Tim Kolberg [markdown readme](https://github.com/timkolberg/341-work/tree/master/week-02-assignment)
 - Alyssa Blank [markdown readme] (https://github.com/AlyssaBlank/341-work/tree/master/week-02-assignment)
 - Marc Lenahan [markdown readme] (https://github.com/MarcLenahan/341-work/tree/master/week-02-assignment)
+- Joe Kinner [markdown readme] (https://github.com/joekinner/341-work/tree/master/Hw-2)
