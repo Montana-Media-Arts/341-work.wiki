@@ -7,6 +7,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 **NOTE:** Please remember that you are also to continue [opening issues](https://github.com/Montana-Media-Arts/341-work/issues) in this repo when you have problems or questions throughout the week. You should also spend some time responding to your fellow classmates issues throughout the week.
 
 # Submissions
+- Nick Moles Example [markdown readme](https://github.com/NickMolesUM/341-work/tree/master/week-02-assignment)
 - Kaylin Behunin [markdown readme](https://github.com/KaylinKeya/week-02-assignment)
 - Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
 - Sean Weber [markdown readme] (https://github.com/sweber20/191/tree/master/HW-2)
@@ -25,6 +26,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - David Cowan [markdown readme] (https://github.com/DaveCowan636/Homework-Week-2)
 - Karli Cotton [markdown readme] (https://github.com/kccotton/Week-02-Assignment)
 - Shelby Swanson [markdown readme] (https://github.com/shelbsjean/340-work/tree/master/week-02-homework)
+- Zach Krell [markdown readme] (https://github.com/ZachKrell/341-work/tree/master/week-02-assignment)
 
 ## Dolan - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
@@ -37,3 +39,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Tim Kolberg [markdown readme](https://github.com/timkolberg/341-work/tree/master/week-02-assignment)
 - Alyssa Blank [markdown readme] (https://github.com/AlyssaBlank/341-work/tree/master/week-02-assignment)
 - Marc Lenahan [markdown readme] (https://github.com/MarcLenahan/341-work/tree/master/week-02-assignment)
+- Joe Kinner [markdown readme] (https://github.com/joekinner/341-work/tree/master/Hw-2)
