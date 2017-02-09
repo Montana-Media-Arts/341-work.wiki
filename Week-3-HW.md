@@ -1,3 +1,5 @@
+**_DUE: Monday - February 20th, 2017 @ 11:59PM_**
+
 This weeks homework has you creating and publishing you first web page. The instructions for this homework are encapsulated in;
 
 - ["Your First Web Page"](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/yourFirstWebPage/)
