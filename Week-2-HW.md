@@ -1,3 +1,5 @@
+**_DUE: Monday - February 13th, 2017 @ 11:59PM_**
+
 Please follow the instructions in the **{ TODO: }**'s written throughout this weeks lectures.
 
 For this week, the main instructions are on the ["Markup & Markdown"](https://montana-media-arts.github.io/mart341-webDev/modules/week-2/markup/#hw2todo) page.
@@ -16,7 +18,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Tylissa Gordon [markdown readme] (https://github.com/gordonty/341-work/tree/master/week-02-assignment)
 - Katherine Cier [markdown readme](https://github.com/katecier/week-02-assignment)
 - Shanelle Parker [markdown readme] (https://github.com/shanellerparker/341-Homework/blob/master/week-02-assignment)
-- China Wendell [markdown readme](https://github.com/misschinatown/week02assignment) 
+- China Wendell [markdown readme](https://github.com/misschinatown/week02assignment)
 - Emily Griffin [markdown readme](https://github.com/egriffin2/341-work/tree/master/week%20-2-assignment)
 - Sierra Shaw   [markdown readme] (https://github.com/MistaSierra/341-work/tree/master/week-02-assignment)
 - Hyein Kang [markdown readme] (https://github.com/hyeink/341-work/tree/master/week-02-assignment)
