@@ -9,7 +9,6 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 # Submissions
 - Nick Moles Example [markdown readme](https://github.com/NickMolesUM/341-work/tree/master/week-02-assignment)
 - Kaylin Behunin [markdown readme](https://github.com/KaylinKeya/week-02-assignment)
-- Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
 - Sean Weber [markdown readme] (https://github.com/sweber20/191/tree/master/HW-2)
 - Laura Sugiyama [markdown readme] (https://github.com/laurasugi/week-02-homework)
 - Cody R. Decker [markdown readme] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/WebDev week 1/readme.md)
@@ -43,3 +42,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Marc Lenahan [markdown readme] (https://github.com/MarcLenahan/341-work/tree/master/week-02-assignment)
 - Joe Kinner [markdown readme] (https://github.com/joekinner/341-work/tree/master/Hw-2)
 - Jessie Devine [markdown readme] (https://github.com/Jessie-Devine/341-work/tree/master/week-02-assignment)
+- Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
