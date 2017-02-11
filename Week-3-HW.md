@@ -19,7 +19,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
 - Sierra Shaw [webpage](https://MistaSierra.github.io/341-work/week-03-hw) - [Week 3 Directory] (https://github.com/MistaSierra/341-work/tree/master/week-03-hw)
 - Stephen Round [webpage](https://stephenround.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/StephenRound/341-work/tree/master/week-03-hw)
-- Tylissa Gordon: [webpage](https://gordonty.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/gordonty/341-work/tree/master/week-03-hw)
+- Tylissa Gordon: [webpage](https://gordonty.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/gordonty/341-work/tree/master/week-03-hw)  
 David Cowan [webpage](https://davecowan636.github.io/Homework-Week-03-Website/) - [Week 3 Directory](https://github.com/DaveCowan636/Homework-Week-03-Website)
 
 ## Evans - 51
