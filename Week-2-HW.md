@@ -27,7 +27,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Karli Cotton [markdown readme] (https://github.com/kccotton/Week-02-Assignment)
 - Shelby Swanson [markdown readme] (https://github.com/shelbsjean/340-work/tree/master/week-02-homework)
 - Zach Krell [markdown readme] (https://github.com/ZachKrell/341-work/tree/master/week-02-assignment)  
-- Valerie Rinder [markdown readme] (https://github.com/ARoomFullofBees/webdew/tree/341-work/master/week-02-assignment)
+- Valerie Rinder [markdown readme] (https://github.com/ARoomFullofBees/341-work/tree/master/week-02-assignment)
 
 ## Evans - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
