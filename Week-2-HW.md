@@ -44,3 +44,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Joe Kinner [markdown readme] (https://github.com/joekinner/341-work/tree/master/Hw-2)
 - Jessie Devine [markdown readme] (https://github.com/Jessie-Devine/341-work/tree/master/week-02-assignment)
 - Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
+- Marcus Milyko [markdown readme](https://github.com/akasharose/MART341_WebDev/tree/master/week_02_assignment)
