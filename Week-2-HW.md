@@ -29,6 +29,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Zach Krell [markdown readme] (https://github.com/ZachKrell/341-work/tree/master/week-02-assignment)  
 - Valerie Rinder [markdown readme] (https://github.com/ARoomFullofBees/341-work/tree/master/week-02-assignment)
 - Aspen Runkel [markdown readme](https://github.com/aspen-runkel/Mart341-S17/tree/master/week-02-assignment)
+- Jackson Wagner [markdown readme](https://github.com/jackson-wagner/340-work/tree/master/week-02-assignment)
 
 ## Evans - 51
 - Olivia Gomes [markdown readme] (https://github.com/livgomes/341-work.git)
