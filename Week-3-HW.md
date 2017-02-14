@@ -23,7 +23,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - David Cowan [webpage](https://davecowan636.github.io/Homework-Week-03-Website/) - [Week 3 Directory](https://github.com/DaveCowan636/Homework-Week-03-Website)
 - Katherine Cier [webpage](https://katecier.github.io/340-work/week-03-hw/) - [Week 3 Directory](https://github.com/katecier/340-work/tree/master/week-03-hw)  
 - Valerie Rinder [webpage](https://aroomfullofbees.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/ARoomFullofBees/341-work/tree/master/week-03-hw)
--Laura Sugiyama [webpage](https://laurasugi.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory] (https://github.com/laurasugi/341-work/tree/master/week-03-hw)
+- Laura Sugiyama [webpage](https://laurasugi.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory] (https://github.com/laurasugi/341-work/tree/master/week-03-hw)
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
