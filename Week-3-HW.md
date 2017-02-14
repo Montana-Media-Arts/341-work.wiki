@@ -21,7 +21,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Stephen Round [webpage](https://stephenround.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/StephenRound/341-work/tree/master/week-03-hw)
 - Tylissa Gordon: [webpage](https://gordonty.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/gordonty/341-work/tree/master/week-03-hw)  
 - David Cowan [webpage](https://davecowan636.github.io/Homework-Week-03-Website/) - [Week 3 Directory](https://github.com/DaveCowan636/Homework-Week-03-Website)
-- Katherine Cier [webpage](https://katecier.github.io/340-work/week-03-hw/) - [Week 3 Directory](https://github.com/katecier/340-work/tree/master/week-03-hw)
+- Katherine Cier [webpage](https://katecier.github.io/340-work/week-03-hw/) - [Week 3 Directory](https://github.com/katecier/340-work/tree/master/week-03-hw)  
 -Valerie Rinder [webpage](https://aroomfullofbees.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/ARoomFullofBees/341-work/tree/master/week-03-hw)
 
 ## Evans - 51
