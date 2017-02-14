@@ -47,3 +47,4 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Olivia Coleman [markdown readme](https://github.com/OliviaColeman/341-Work/tree/master/week-02-assignment)
 - Marcus Milyko [markdown readme](https://github.com/akasharose/MART341_WebDev/tree/master/week_02_assignment)
 - Cathryn Haberman [markdown readme](https://github.com/cathryn-haberman/341_work/tree/master/week-02-assignment)
+- Brittany Herrmann [markdown readme](https://github.com/brittanyherrmann/340-work/tree/master/week-02-assignment)
