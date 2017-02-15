@@ -31,7 +31,7 @@ Please make sure both files, `index.html` as well as your second page, get uploa
 
 In addition, as with every week, you are to include a README.md file, that will serve as your report for the week. Please remember to keep track of your progress throughout the week so that you can talk about it in this report. I would also take screenshots of your website as your develop it and include them in this report. (To do that, place them in a child directory labelled something like `imgs/`, then create relative links to them within your markdown file.)
 
-You should also discuss your experience with the [Wayback Machine via the Internet Archive](archive.org). Per the instructions from the []"Viewing Other Work" page](https://montana-media-arts.github.io/mart341-webDev/modules/week-4/ViewingOthersWork/); you are to look at two sites, discussing their first appearance, and evolution.
+You should also discuss your experience with the [Wayback Machine via the Internet Archive](archive.org). Per the instructions from the ["Viewing Other Work" page](https://montana-media-arts.github.io/mart341-webDev/modules/week-4/ViewingOthersWork/); you are to look at two sites, discussing their first appearance, and evolution.
 
 ## Instructions for Submission
 
