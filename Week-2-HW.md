@@ -30,6 +30,7 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Valerie Rinder [markdown readme] (https://github.com/ARoomFullofBees/341-work/tree/master/week-02-assignment)
 - Aspen Runkel [markdown readme](https://github.com/aspen-runkel/Mart341-S17/tree/master/week-02-assignment)
 - Jackson Wagner [markdown readme](https://github.com/jackson-wagner/340-work/tree/master/week-02-assignment)
+
 -Marc Hendrickson [markdown readme] (https://github.com/marchendrickson/341-work/tree/master/Week%2002%20Assignment)
 
 ## Evans - 51
