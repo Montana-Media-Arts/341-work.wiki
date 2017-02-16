@@ -7,14 +7,13 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 **NOTE:** Please remember that you are also to continue [opening issues](https://github.com/Montana-Media-Arts/341-work/issues) in this repo when you have problems or questions throughout the week. You should also spend some time responding to your fellow classmates issues throughout the week.
 
 # Submissions
-- Nick Moles Example [markdown readme](https://github.com/NickMolesUM/341-work/tree/master/week-02-assignment)
-- Kaylin Behunin [markdown readme](https://github.com/KaylinKeya/week-02-assignment)
-- Sean Weber [markdown readme] (https://github.com/sweber20/191/tree/master/HW-2)
-- Laura Sugiyama [markdown readme] (https://github.com/laurasugi/week-02-homework)
-- Cody R. Decker [markdown readme] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/WebDev week 1/readme.md)
+Please add your submission under your Section heading:
 
 ## Moles - 50
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
+- Nick Moles Example [markdown readme](https://github.com/NickMolesUM/341-work/tree/master/week-02-assignment)
+- Laura Sugiyama [markdown readme] (https://github.com/laurasugi/week-02-homework)
+- Sean Weber [markdown readme] (https://github.com/sweber20/191/tree/master/HW-2)
 - Stephen Round [markdown readme](https://github.com/StephenRound/341-work/blob/master/week-02-assignment)
 - Tylissa Gordon [markdown readme] (https://github.com/gordonty/341-work/tree/master/week-02-assignment)
 - Katherine Cier [markdown readme](https://github.com/katecier/week-02-assignment)
@@ -33,8 +32,11 @@ For this week, the main instructions are on the ["Markup & Markdown"](https://mo
 - Marc Hendrickson [markdown readme] (https://github.com/marchendrickson/341-work/tree/master/Week%2002%20Assignment)
 
 ## Evans - 51
-- Olivia Gomes [markdown readme] (https://github.com/livgomes/341-work.git)
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
+- Justine Evans [markdown readme] (https://github.com/JustineEvansUM/341-work/tree/master/Week-02-Assignment)
+- Olivia Gomes [markdown readme] (https://github.com/livgomes/341-work.git)
+- Cody R. Decker [markdown readme] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/WebDev week 1/readme.md)
+- Kaylin Behunin [markdown readme](https://github.com/KaylinKeya/week-02-assignment)
 - Scott LaForest [markdown readme](https://github.com/scottyla19/341-work/tree/master/week-02-assignment)
 - Conner Kruger-Morrison [markdown readme](https://github.com/Noblekrug/341-work/tree/master/week-02-assignment)
 - Victoria Lassettre [markdown readme](https://github.com/VictoriaLassettre/341-work/tree/master/week-02-assignment)
