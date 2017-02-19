@@ -26,6 +26,8 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Laura Sugiyama [webpage](https://laurasugi.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory] (https://github.com/laurasugi/341-work/tree/master/week-03-hw)
 - Marc Hendrickson [webpage](https://marchendrickson.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/marchendrickson/341-work/tree/master/week-03-hw)
 - Hyein Kang [webpage](https://hyeink.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/hyeink/341-work/tree/master/week-03-hw)
+- Zach Krell [Webpage](https://zachkrell.github.io/341-work/week-03-hm/) - [Week 3 Directory](https://github.com/ZachKrell/341-work/tree/master/week-03-hm)
+
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
