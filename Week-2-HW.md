@@ -23,7 +23,7 @@ Please add your submission under your Section heading:
 - Sierra Shaw   [markdown readme] (https://github.com/MistaSierra/341-work/tree/master/week-02-assignment)
 - Hyein Kang [markdown readme] (https://github.com/hyeink/341-work/tree/master/week-02-assignment)
 - David Cowan [markdown readme] (https://github.com/DaveCowan636/Homework-Week-2)
-- Karli Cotton [markdown readme] (https://github.com/kccotton/Week-02-Assignment)
+- Karli Cotton [markdown readme] (https://github.com/kccotton/341-work/tree/master/Week-02-Assignment)
 - Shelby Swanson [markdown readme] (https://github.com/shelbsjean/340-work/tree/master/week-02-homework)
 - Zach Krell [markdown readme] (https://github.com/ZachKrell/341-work/tree/master/week-02-assignment)  
 - Valerie Rinder [markdown readme] (https://github.com/ARoomFullofBees/341-work/tree/master/week-02-assignment)
