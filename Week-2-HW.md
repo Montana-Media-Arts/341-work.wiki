@@ -52,5 +52,4 @@ Please add your submission under your Section heading:
 - Marcus Milyko [markdown readme](https://github.com/akasharose/MART341_WebDev/tree/master/week_02_assignment)
 - Cathryn Haberman [markdown readme](https://github.com/cathryn-haberman/341_work/tree/master/week-02-assignment)
 - Brittany Herrmann [markdown readme](https://github.com/brittanyherrmann/340-work/tree/master/week-02-assignment)
-
--Ellen Kuehl [markdown readme] (https://github.com/ellenkuehl/341-work)
+-Ellen Kuehl [markdown readme] (https://github.com/ellenkuehl/341Work#justine-evans-section-51)
