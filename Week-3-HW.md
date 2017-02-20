@@ -39,4 +39,4 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Victoria Lassettre [webpage](https://victorialassettre.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/VictoriaLassettre/341-work/tree/master/week-03-hw/readme.md)
 - Tim Kolberg [webpage](https://timkolberg.github.io/341-work/week-03-hw/) - [Week 3 Directory]
 (https://github.com/timkolberg/341-work/tree/master/week-03-hw)
-- Micah Pengilly: [webpage](https://mcpengilly.github.io/341-work/week-03-hw/)
+- Micah Pengilly: [webpage](https://mcpengilly.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/mcpengilly/341-work/tree/master/week-03-hw)
