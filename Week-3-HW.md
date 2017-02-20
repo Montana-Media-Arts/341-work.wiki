@@ -28,6 +28,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Hyein Kang [webpage](https://hyeink.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/hyeink/341-work/tree/master/week-03-hw)
 - Zach Krell [Webpage](https://zachkrell.github.io/341-work/week-03-hm/) - [Week 3 Directory](https://github.com/ZachKrell/341-work/tree/master/week-03-hm)
 - Shanelle Parker [webpage](https://shanellerparker.github.io/341-Homework/week-03-assignment/) - [Week 3 Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-03-assignment/readme2.md)
+- Karli Cotton [Webpage](https://kccotton.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/kccotton/341-work/tree/master/week-03-hw)
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
