@@ -31,7 +31,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Karli Cotton [Webpage](https://kccotton.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/kccotton/341-work/tree/master/week-03-hw)
 - China Wendell [webpage](https://misschinatown.github.io/341-work/) - [ Week 3 Directory](https://github.com/misschinatown/341-work/blob/master/Week3Readme.md)
 - Shelby Swanson: [webpage](https://shelbsjean.github.io/340-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/shelbsjean/340-work/tree/master/week-03-hw)
-- Cody R. Decker: [webpage](https://github.com/CRDecker96/WebDev341/blob/master/week3/index.htm) - [Week 3 Directory](https://github.com/CRDecker96/WebDev341/tree/master/week3)
+- Cody R. Decker: [webpage](https://CRDecker96/WebDev341/blob/master/week3/index.htm) - [Week 3 Directory](https://github.com/CRDecker96/WebDev341/tree/master/week3)
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
