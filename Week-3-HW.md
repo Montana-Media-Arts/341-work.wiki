@@ -30,6 +30,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Shanelle Parker [webpage](https://shanellerparker.github.io/341-Homework/week-03-assignment/) - [Week 3 Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-03-assignment/readme2.md)
 - Karli Cotton [Webpage](https://kccotton.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/kccotton/341-work/tree/master/week-03-hw)
 - China Wendell [webpage](https://misschinatown.github.io/341-work/) - [ Week 3 Directory](https://github.com/misschinatown/341-work/blob/master/Week3Readme.md)
+- Shelby Swanson: [webpage](https://shelbsjean.github.io/340-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/shelbsjean/340-work/tree/master/week-03-hw)
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
