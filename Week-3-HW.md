@@ -44,4 +44,4 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Micah Pengilly: [webpage](https://mcpengilly.github.io/341-work/week-03-hw/) - [Week 3 Directory] (https://github.com/mcpengilly/341-work/tree/master/week-03-hw)
 - Cathryn Haberman: [webpage](https://cathryn-haberman.github.io/341_work/week-03-hw/) - [Week 3 Directory](https://github.com/cathryn-haberman/341_work/tree/master/week-03-hw)
 - Ellen Kuehl: [webpage](https://ellenkuehl.github.io/341Work/week-03-hw/) - [Week 3 Directory]( https://github.com/ellenkuehl/341Work/tree/master/week-03-hw)
-- Marcus Milyko: [webpage](file:///C:/Users/mmilyko/Documents/MART341_WebDev/week_03_homework/index.html) - [Week 3 Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_03_homework)
+- Marcus Milyko: [webpage](https://akasharose.github.io/MART341_WebDev/week_03_homework/index.html) - [Week 3 Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_03_homework)
