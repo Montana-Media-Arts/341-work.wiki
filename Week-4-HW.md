@@ -48,6 +48,7 @@ _Please add your submission links here._
 
 - Stu Dent; [HW 4 Repo Directory](#), [Live Website](#)
 - Stephen Round; [Hw 4 Repo Directory](https://github.com/StephenRound/341-work/tree/master/week-04-hw), [Live Website](https://stephenround.github.io/341-work/week-04-hw/)
+-Laura Sugiyama; [Hw 4 Repo Directory](https://github.com/laurasugi/week-04-hw), [Live Website](https://laurasugi.github.io/week-04-hw/)
 
 
 
