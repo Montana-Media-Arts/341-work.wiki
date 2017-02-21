@@ -34,7 +34,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Shelby Swanson: [webpage](https://shelbsjean.github.io/340-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/shelbsjean/340-work/tree/master/week-03-hw)
 - Cody R. Decker: [webpage](https://CRDecker96/WebDev341/blob/master/week3/index.htm) - [Week 3 Directory](https://github.com/CRDecker96/WebDev341/tree/master/week3)
 - Jackson Wagner: [webpage](https://jackson-wagner.github.io/340-work/) - [Week 3 Directory]
-(https://github.com/jackson-wagner/340-work/tree/master/week-03-assignment
+(https://github.com/jackson-wagner/340-work/tree/master/week-03-assignment)
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
