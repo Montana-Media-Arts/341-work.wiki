@@ -42,7 +42,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Scott LaForest: [webpage](https://scottyla19.github.io/341-work/week-3-hw/) - [Week 3 Directory](https://github.com/scottyla19/341-work/tree/master/week-3-hw)
 - Olivia Coleman: [webpage](https://oliviacoleman.github.io/341-Work/week-03-hw/) - [Week 3 Directory](https://github.com/OliviaColeman/341-Work/tree/master/week-03-hw)
 - Jacob Williams: [webpage](https://jaketheflare.github.io/341-work/week-03-he/) - [Week 3 Directory] (https://github.com/JakeTheFlare/341-work/tree/master/week-03-he)
-- Olivia Gomes: [webpage] (https://livgomes.github.io/341-work/week-03-hw/)
+- Olivia Gomes: [webpage] (https://livgomes.github.io/341-work/week-03-hw/) -[Week 3 Directory] (https://github.com/livgomes/Week03-HW.git)
 - Victoria Lassettre [webpage](https://victorialassettre.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/VictoriaLassettre/341-work/tree/master/week-03-hw/readme.md)
 - Tim Kolberg [webpage](https://timkolberg.github.io/341-work/week-03-hw/) - [Week 3 Directory]
 (https://github.com/timkolberg/341-work/tree/master/week-03-hw)
