@@ -39,6 +39,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
+- Justine Evans: [webpage[(https://justineevansum.github.io/341-work/Week-03-Assignment/) - [Week 3 Directory](https://github.com/JustineEvansUM/341-work/tree/master/Week-03-Assignment)
 - Alyssa Blank: [webpage](https://alyssablank.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/AlyssaBlank/341-work/tree/master/week-03-hw)
 - Scott LaForest: [webpage](https://scottyla19.github.io/341-work/week-3-hw/) - [Week 3 Directory](https://github.com/scottyla19/341-work/tree/master/week-3-hw)
 - Olivia Coleman: [webpage](https://oliviacoleman.github.io/341-Work/week-03-hw/) - [Week 3 Directory](https://github.com/OliviaColeman/341-Work/tree/master/week-03-hw)
