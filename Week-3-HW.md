@@ -54,4 +54,4 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Marcus Milyko: [webpage](https://akasharose.github.io/MART341_WebDev/week_03_homework/index.html) - [Week 3 Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_03_homework)
 - Jessie Devine: [webpage](https://jessie-devine.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-03-hw)
 - Marc Lenahan: [webpage](https://marclenahan.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/MarcLenahan/341-work/tree/master/week-03-hw)
-- Joe Kinner: [webpage] (https://github.com/joekinner/341-work/blob/master/Week-03-hw/index.html) - [week 3 Directory]
+- Joe Kinner: [webpage] (https://github.com/joekinner/341-work/blob/master/Week-03-hw/index.html) - [Week 3 Directory]
