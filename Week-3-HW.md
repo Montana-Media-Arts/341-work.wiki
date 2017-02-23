@@ -55,3 +55,4 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Jessie Devine: [webpage](https://jessie-devine.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-03-hw)
 - Marc Lenahan: [webpage](https://marclenahan.github.io/341-work/week-03-hw/index.html) - [Week 3 Directory](https://github.com/MarcLenahan/341-work/tree/master/week-03-hw)
 - Joe Kinner: [webpage] (https://github.com/joekinner/341-work/blob/master/Week-03-hw/index.html) - [Week 3 Directory]
+- Jackson Carol: [webpage] (https://jackcarol59.github.io/MART-341-Work/Week-03-HW/index.html) - [Week 3 Directory] (https://github.com/JackCarol59/MART-341-Work/tree/master/Week-03-HW)
