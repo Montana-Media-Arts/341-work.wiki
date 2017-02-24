@@ -31,6 +31,7 @@ Please add your submission under your Section heading:
 - Marc Hendrickson [markdown readme] (https://github.com/marchendrickson/341-work/tree/master/Week%2002%20Assignment)
 - Conner Kruger-Morrison [markdown readme](https://github.com/Noblekrug/341-work/tree/master/week-02-assignment)
 - Brittany Herrmann [markdown readme](https://github.com/brittanyherrmann/340-work/tree/master/week-02-assignment)
+- Ashlyn Lyons [markdown readme] (https://github.com/ashlynlyons13/341-work/tree/master)
 
 ## Evans - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
