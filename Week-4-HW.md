@@ -53,7 +53,7 @@ _Please add your submission links here._
 - Karli Cotton; [Hw 4 Repo Directory](https://github.com/kccotton/341-work/tree/master/week-04-hw), [Live Website](https://kccotton.github.io/341-work/week-04-hw/)
 - Katherine Cier; [Hw 4 Repo Directory](https://github.com/katecier/340-work/tree/master/week-04-hw), [Live Website](https://katecier.github.io/340-work/week-04-hw/)
 - Tylissa Gordon; [HW 4 Repo Directory](https://github.com/gordonty/341-work/tree/master/HW-4), [live website] (https://gordonty.github.io/341-work/HW-4/)
-
+= Zachary Krell; [HW 4 Repo Directory](https://github.com/ZachKrell/341-work/tree/master/week-04-hw), [Live Website](https://zachkrell.github.io/341-work/week-04-hw/)
 
 
 
