@@ -67,3 +67,4 @@ _Please add your submission links here._
 - Marc Lenahan [HW 4 Repo Directory](https://github.com/MarcLenahan/341-work/tree/master/HW-4), [Live Website](https://marclenahan.github.io/341-work/HW-4/index.html)
 - Tim Kolberg [HW 4 Repository Directory](https://github.com/timkolberg/341-work/tree/master/week-04-hw), [Live website]
 (https://timkolberg.github.io/341-work/week-04-hw/index.html)
+- Haley Tatalovich [HW 4 Repo Directory](https://github.com/HaleyTat/341-work/tree/master/week-04-assignment), [Live Website](https://HaleyTat.github.io/341-work/week-04-assignment/index.html)
