@@ -62,7 +62,7 @@ _Please add your submission links here._
 - Hyein Kang; [HW 4 Repo Directory] (https://github.com/hyeink/341-work/tree/master/HW-4), [Live Website] (https://hyeink.github.io/341-work/HW-4/)
 
 -China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW) [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/
-(https://misschinatown.github.io/341-work/Week%2004%20HW/root:definitions.html)
+[Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/root:definitions.html)
 
 
 ## Section 51
