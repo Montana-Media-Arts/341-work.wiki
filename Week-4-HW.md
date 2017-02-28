@@ -75,5 +75,5 @@ _Please add your submission links here._
 - Haley Tatalovich [HW 4 Repo Directory](https://github.com/HaleyTat/341-work/tree/master/week-04-assignment), [Live Website](https://HaleyTat.github.io/341-work/week-04-assignment/index.html)
 - Micah Pengilly [HW 4 Repo Directory](https://mcpengilly.github.io/341-work/week-04-hw), [Live Website](https://mcpengilly.github.io/341-work/week-04-hw/index.html)
 - Jacob Williams [HW 4 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-4), [Live Website](https://jaketheflare.github.io/341-work/HW-4/index.html) 
-
+- olivia gomes [HW 4 Repo Directory] (https://github.com/livgomes/week-04-hw.git), [Live Website] (https://livgomes.github.io/week-04-hw/index.html)
 - Ellen Kuehl [Hw 4 Repo Directory](https://github.com/ellenkuehl/341Work/tree/master/week-04-hw), [Live Website](https://ellenkuehl.github.io/341Work/week-04-hw/index.html)
