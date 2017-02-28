@@ -56,6 +56,7 @@ _Please add your submission links here._
 - Zachary Krell; [HW 4 Repo Directory](https://github.com/ZachKrell/341-work/tree/master/week-04-hw), [Live Website](https://zachkrell.github.io/341-work/week-04-hw/)
 - Shelby Swanson; [HW 4 Repo Directory](https://github.com/shelbsjean/340-work/tree/master/week-04-hw), [Live Website](https://shelbsjean.github.io/340-work/week-04-hw/)
 - Sierra Shaw; [HW 4 Repo Directory] (https://github.com/Mistasierra/341-work/tree/master/week-04-hw), [Live Website](https://Mistasierra.github.io/341-work/week-04-hw/)
+- Valerie Rinder; [HW 4 Repo Directory] (https://github.com/ARoomFullofBees/341-work/tree/master/week-04), [Live Website](https://aroomfullofbees.github.io/341-work/week-04/)
 
 
 
