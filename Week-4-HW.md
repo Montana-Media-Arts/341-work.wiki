@@ -61,7 +61,7 @@ _Please add your submission links here._
 - Jackson Wagner; [HW 4 Repo Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-04-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-04-assignment/)
 - Hyein Kang; [HW 4 Repo Directory] (https://github.com/hyeink/341-work/tree/master/HW-4), [Live Website] (https://hyeink.github.io/341-work/HW-4/)
 
--China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW) [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/
+-China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW) [Live Website] (https://misschinatown.github.io/341-work/Week%2004%20HW/
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/root:definitions.html)
 
 
