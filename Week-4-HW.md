@@ -79,3 +79,4 @@ _Please add your submission links here._
 - olivia gomes [HW 4 Repo Directory] (https://github.com/livgomes/week-04-hw.git), [Live Website] (https://livgomes.github.io/week-04-hw/index.html)
 - Ellen Kuehl [Hw 4 Repo Directory](https://github.com/ellenkuehl/341Work/tree/master/week-04-hw), [Live Website](https://ellenkuehl.github.io/341Work/week-04-hw/index.html)
 - Marcus Milyko [HW 4 Repo Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_04_homework) [Live Website](https://akasharose.github.io/MART341_WebDev/week_04_homework/index.html)
+-China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW) [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/)
