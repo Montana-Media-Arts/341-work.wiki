@@ -32,7 +32,7 @@ Please add your submission under your Section heading:
 - Conner Kruger-Morrison [markdown readme](https://github.com/Noblekrug/341-work/tree/master/week-02-assignment)
 - Brittany Herrmann [markdown readme](https://github.com/brittanyherrmann/340-work/tree/master/week-02-assignment)
 - Ashlyn Lyons [markdown readme] (https://github.com/ashlynlyons13/341-work/tree/master)
-
+- Mason Birgenheier [markdown readme] (https://github.com/mason-birgenheier/341-Work/tree/master/week%202)
 ## Evans - 51
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 - Justine Evans [markdown readme] (https://github.com/JustineEvansUM/341-work/tree/master/Week-02-Assignment)
@@ -56,4 +56,3 @@ Please add your submission under your Section heading:
 - Ellen Kuehl [markdown readme] (https://github.com/ellenkuehl/341Work#justine-evans-section-51)
 - Jackson Carol [markdown readme] (https://github.com/JackCarol59/MART-341-Work/tree/master/Week-02-hw)
 - Dylan McClean [markdown readme] (https://github.com/Dylan-McClean/341-Work/tree/master/Week-2)
-- Mason Birgenheier [markdown readme] (https://github.com/mason-birgenheier/341-Work/tree/master/week%202)
