@@ -33,7 +33,9 @@ Please add your submission under your Section heading:
 - Brittany Herrmann [markdown readme](https://github.com/brittanyherrmann/340-work/tree/master/week-02-assignment)
 - Ashlyn Lyons [markdown readme] (https://github.com/ashlynlyons13/341-work/tree/master)
 - Mason Birgenheier [markdown readme] (https://github.com/mason-birgenheier/341-Work/tree/master/week%202)
+
 ## Evans - 51
+
 - Michael Musick [markdown readme](https://github.com/Montana-Media-Arts/341-work/tree/master/week-02-assignment)
 - Justine Evans [markdown readme] (https://github.com/JustineEvansUM/341-work/tree/master/Week-02-Assignment)
 - Olivia Gomes [markdown readme] (https://github.com/livgomes/341-work.git)
