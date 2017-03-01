@@ -28,8 +28,25 @@ Utilizing the form elements and image elements you learned about this week you a
 ### Reminder
 You should create a new HW-5 directory in your git repo to submit the homework. To do this, you might;
 
-1. Create a new homework directory within your class git repo. I would suggest you label this something like `HW-4`.
+1. Create a new homework directory within your class git repo. I would suggest you label this something like `HW-5`.
 2. Create an `index.html` document to write your page to.
+
+
+### Directory Structure
+
+Your directory structure should look like the following for HW-5. (NOTE: Your image names will differ. They should represent the actual image.)
+
+```bash
+HW-5
+├── imgs
+│   ├── img1_forPage.jpg
+│   ├── img2_forPage.png
+│   ├── img3_forPage.png
+│   ├── process_image_for_readme_1.png
+│   └── process_image_for_readme_2.jpg
+├── index.html
+└── readme.md
+```
 
 
 ### Example Page
