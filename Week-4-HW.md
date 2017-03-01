@@ -60,7 +60,7 @@ _Please add your submission links here._
 - Valerie Rinder; [HW 4 Repo Directory] (https://github.com/ARoomFullofBees/341-work/tree/master/week-04), [Live Website](https://aroomfullofbees.github.io/341-work/week-04/)
 - Jackson Wagner; [HW 4 Repo Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-04-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-04-assignment/)
 - Hyein Kang; [HW 4 Repo Directory] (https://github.com/hyeink/341-work/tree/master/HW-4), [Live Website] (https://hyeink.github.io/341-work/HW-4/)
-- Mason Birgenheier [HW 4 Repo Directory](https://github.com/mason-birgenheier/341-Work/tree/master/week%204), [Live Website](file:///Users/user/Documents/341-work/341-Work/week%204/index.html)
+- Mason Birgenheier [HW 4 Repo Directory](https://github.com/mason-birgenheier/341-Work/tree/master/week%204), [Live Website](https://mason-birgenheier.github.io/341-Work/week%204/)
 - Emily Griffin; [HW 4 Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-4), [Live Website](https://egriffin2.github.io/341-work/HW-4/)
 
 -China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW)
