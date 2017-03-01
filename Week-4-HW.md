@@ -29,7 +29,7 @@ Please make sure both files, `index.html` as well as your second page, get uploa
 
 ## Technical Report
 
-In addition, as with every week, you are to include a README.md file, that will serve as your report for the week. Please remember to keep track of your progress throughout the week so that you can talk about it in this report. I would also take screenshots of your website as your develop it and include them in this report. (To do that, place them in a child directory labelled something like `imgs/`, then create relative links to them within your markdown file.)
+In addition, as with every week, you are to include a README.md file, that will serve as your report for the week. Please remember to keep track of your progress throughout the week so that you can talk about it in this report. I would also take screenshots of your websites development included in the report. (To do that, place them in the same `imgs` child directory used for your HTML page. Then reference them with relative links within your markdown file.)
 
 You should also discuss your experience with the [Wayback Machine via the Internet Archive](archive.org). Per the instructions from the ["Viewing Other Work" page](https://montana-media-arts.github.io/mart341-webDev/modules/week-4/ViewingOthersWork/); you are to look at two sites, discussing their first appearance, and evolution.
 
@@ -61,7 +61,7 @@ _Please add your submission links here._
 - Jackson Wagner; [HW 4 Repo Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-04-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-04-assignment/)
 - Hyein Kang; [HW 4 Repo Directory] (https://github.com/hyeink/341-work/tree/master/HW-4), [Live Website] (https://hyeink.github.io/341-work/HW-4/)
 
--China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW) 
+-China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW)
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW)
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/root:definitions.html)
 
@@ -82,9 +82,8 @@ _Please add your submission links here._
 (https://timkolberg.github.io/341-work/week-04-hw/index.html)
 - Haley Tatalovich [HW 4 Repo Directory](https://github.com/HaleyTat/341-work/tree/master/week-04-assignment), [Live Website](https://HaleyTat.github.io/341-work/week-04-assignment/index.html)
 - Micah Pengilly [HW 4 Repo Directory](https://mcpengilly.github.io/341-work/week-04-hw), [Live Website](https://mcpengilly.github.io/341-work/week-04-hw/index.html)
-- Jacob Williams [HW 4 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-4), [Live Website](https://jaketheflare.github.io/341-work/HW-4/index.html) 
+- Jacob Williams [HW 4 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-4), [Live Website](https://jaketheflare.github.io/341-work/HW-4/index.html)
 - olivia gomes [HW 4 Repo Directory] (https://github.com/livgomes/week-04-hw.git), [Live Website] (https://livgomes.github.io/week-04-hw/index.html)
 - Ellen Kuehl [Hw 4 Repo Directory](https://github.com/ellenkuehl/341Work/tree/master/week-04-hw), [Live Website](https://ellenkuehl.github.io/341Work/week-04-hw/index.html)
 - Marcus Milyko [HW 4 Repo Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_04_homework) [Live Website](https://akasharose.github.io/MART341_WebDev/week_04_homework/index.html)
 - Jessie Devine [HW 4 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-04-hw), [Live Website](https://Jessie-Devine.github.io/341-work/week-04-hw/index.html)
-

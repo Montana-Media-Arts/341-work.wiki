@@ -1,0 +1,65 @@
+# Questionnaire
+
+Utilizing the form elements and image elements you learned about this week you are to create a questionnaire. This questionnaire does not need to be about anything in specific, just a set of loosely related and grouped questions. In addition the form elements that will make up your questionnaire, you are to add at least three different images to the questionnaire page.
+
+
+## Specifications
+
+- This questionnaire should use at least 5 different form element types, in addition to the submit element.
+- This questionnaire must appropriately use the `<form>` element to wrap the form elements in.
+- The questionnaire should use `<label>` elements to make all form elements in the questionnaire accessible.
+- At least one of your form elements must use the `require` attribute.
+- You should use the `autofocus` attribute on the first form element in the questionnaire.
+- You should use the `placeholder=""` attribute in at least one form element.
+- You are required to appropriate `name=""` attributes for each formfield.
+- You should consider using the `<fieldset>` element to make logical groupings in your form.
+- You need to include at least 3 separate images in your page.
+- These images can be used however you want in your page from a content standpoint.
+- These images should be;
+    - Stored in a child-directory labeled `imgs` or `resources`.
+    - Your `src=""` URL's should be relative URL's.
+    - The images should be appropriately sized in both pixels and file-size.
+    - You should utilize the `width=""` & `height=""` attributes for all images.
+    - Each image should utilize the `alt=""` & `title=""` attributes appropriately.
+- One image should also be a link to another external website.
+
+
+
+### Reminder
+You should create a new HW-5 directory in your git repo to submit the homework. To do this, you might;
+
+1. Create a new homework directory within your class git repo. I would suggest you label this something like `HW-4`.
+2. Create an `index.html` document to write your page to.
+
+
+### Example Page
+
+Please see the following example page as a reference.
+
+- [The Buffalo Questionnaire](https://montana-media-arts.github.io/341-work/HW-Examples/week-05/)
+- [Code on GitHub](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-05)
+
+
+## Technical Report
+
+In addition, as with every week, you are to include a README.md file, that will serve as your report for the week. Please remember to keep track of your progress throughout the week so that you can talk about it in this report. I would also take screenshots of your websites development included in the report. (To do that, place them in the same `imgs` child directory used for your HTML page. Then reference them with relative links within your markdown file.)
+
+
+## Instructions for Submission
+
+As with last week, you will provide a link to your GitHub HW directory, such that I can see your readme for the week, as well as the files in the directory. You will also include a direct link to your live site.
+
+
+
+----------------
+
+# Submissions
+
+_Please add your submission links here._
+
+
+## Section 50
+
+
+
+## Section 51
