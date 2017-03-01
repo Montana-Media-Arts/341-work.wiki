@@ -36,7 +36,7 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Jackson Wagner: [webpage](https://jackson-wagner.github.io/340-work/) - [Week 3 Directory]
 (https://github.com/jackson-wagner/340-work/tree/master/week-03-assignment)
 - Emily Griffin: [webpage](https://egriffin2.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/egriffin2/341-work/tree/master/week-03-hw)
-- Mason Birgenheier: [webpage]https://mason-birgenheier.github.io/341-work/week%203/) - [Week 3 Directory] (https://github.com/mason-birgenheier/341-Work/tree/master/week%203)
+- Mason Birgenheier: [webpage]https://mason-birgenheier.github.io/341-work/week%203/) - [Week 3 Directory] (https://github.com/mason-birgenheier/341-Work/tree/master/week%203/)
 
 ## Evans - 51
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
