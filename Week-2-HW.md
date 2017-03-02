@@ -58,3 +58,4 @@ Please add your submission under your Section heading:
 - Ellen Kuehl [markdown readme] (https://github.com/ellenkuehl/341Work#justine-evans-section-51)
 - Jackson Carol [markdown readme] (https://github.com/JackCarol59/MART-341-Work/tree/master/Week-02-hw)
 - Dylan McClean [markdown readme] (https://github.com/Dylan-McClean/341-Work/tree/master/Week-2)
+- Loren LaValley [markdown readme](https://github.com/lrjlavalley222/341HW/tree/master/week-02)
