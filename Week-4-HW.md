@@ -62,7 +62,7 @@ _Please add your submission links here._
 - Hyein Kang; [HW 4 Repo Directory] (https://github.com/hyeink/341-work/tree/master/HW-4), [Live Website] (https://hyeink.github.io/341-work/HW-4/)
 - Mason Birgenheier [HW 4 Repo Directory](https://github.com/mason-birgenheier/341-Work/tree/master/week%204), [Live Website](https://mason-birgenheier.github.io/341-Work/week%204/)
 - Emily Griffin; [HW 4 Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-4), [Live Website](https://egriffin2.github.io/341-work/HW-4/)
-
+-Cody R Decker; [HW 4 Repo Directory](https://github.com/CRDecker96/WebDev341/tree/master/Week4), [Live Website](https://crdecker96.github.io/WebDev341/Week4)
 -China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW)
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW)
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/root:definitions.html)
