@@ -89,3 +89,4 @@ _Please add your submission links here._
 - Marcus Milyko [HW 4 Repo Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_04_homework) [Live Website](https://akasharose.github.io/MART341_WebDev/week_04_homework/index.html)
 - Jessie Devine [HW 4 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-04-hw), [Live Website](https://Jessie-Devine.github.io/341-work/week-04-hw/index.html)
 - Joe Kinner [Hw 4 Repo Directory](https://github.com/joekinner/341-work/tree/master/hw-4), [Live Website](file:///Users/JoeKinner/340-work/hw-4/index.html)
+- Jackson Carol [Hw 4 Repo Ditrectory](https://github.com/JackCarol59/MART-341-Work/tree/master/Week-04-HW) [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-04-HW/index.html)
