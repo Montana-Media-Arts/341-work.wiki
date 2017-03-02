@@ -66,7 +66,6 @@ _Please add your submission links here._
 -China Wendell [HW 4 Repo Directory](https://github.com/misschinatown/341-work/tree/master/Week%2004%20HW)
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW)
 [Live Website](https://misschinatown.github.io/341-work/Week%2004%20HW/root:definitions.html)
-
 -David Cowan
 [Week-04-HW](https://github.com/DaveCowan636/Week-04-HW/tree/master)
 [Live Website](https://davecowan636.github.io/Week-04-HW/)
