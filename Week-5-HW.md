@@ -85,3 +85,5 @@ _Please add your submission links here._
 - Olivia Coleman: [HW 5 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-05), [Live Website](https://oliviacoleman.github.io/341-Work/hw-05/)
 - Marc Hendrickson: [HW-05 Readme](https://github.com/marchendrickson/341-work/tree/master/HW-05), [Live Website](https://marchendrickson.github.io/341-work/HW-05/)
 - Victoria Lassettre [HW 5 Directory](https://github.com/VictoriaLassettre/341-work/tree/master/hw-5), [Live Website](https://victorialassettre.github.io/341-work/hw-5)
+- Tim Kolberg [week-05-hw directory](https://github.com/timkolberg/341-work/tree/master/week-05-hw), [Live Website] 
+(https://timkolberg.github.io/341-work/week-05-hw)
