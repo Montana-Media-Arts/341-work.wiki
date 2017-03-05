@@ -77,7 +77,7 @@ _Please add your submission links here._
 
 ## Section 50
 - Tylissa Gordon: [week-5-hw Directory](https://github.com/gordonty/341-work/tree/master/week-5-hw), [Live website](https://gordonty.github.io/341-work/week-5-hw/)
-- Katherine Cier: [week-5-hw Directory](https://katecier.github.io/340-work/week-04-hw/), [Live website](https://katecier.github.io/340-work/week-05-hw/)
+- Katherine Cier: [week-5-hw Directory](https://github.com/katecier/340-work/tree/master/week-05-hw), [Live website](https://katecier.github.io/340-work/week-05-hw/)
 
 
 
