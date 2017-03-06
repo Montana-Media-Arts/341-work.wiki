@@ -79,7 +79,7 @@ _Please add your submission links here._
 - Tylissa Gordon: [week-5-hw Directory](https://github.com/gordonty/341-work/tree/master/week-5-hw), [Live website](https://gordonty.github.io/341-work/week-5-hw/)
 - Katherine Cier: [week-5-hw Directory](https://github.com/katecier/340-work/tree/master/week-05-hw), [Live website](https://katecier.github.io/340-work/week-05-hw/)
 - Stephen Round: [week-5-hw Directory](https://github.com/StephenRound/341-work/tree/master/week-05-hw), [Live website](https://stephenround.github.io/341-work/week-05-hw/)
-- Aspen Runkel: [week-05-hw Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-05-hw), [Live Website](http://aspen-runkel/mart341-S17/tree/master/week-05-hw)
+- Aspen Runkel: [week-05-hw Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-05-hw), [Live Website](http://aspen-runkel.github.io/mart341-S17/week-05-hw)
 
 
 
