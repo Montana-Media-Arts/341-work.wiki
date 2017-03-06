@@ -88,3 +88,4 @@ _Please add your submission links here._
 - Victoria Lassettre [HW 5 Directory](https://github.com/VictoriaLassettre/341-work/tree/master/hw-5), [Live Website](https://victorialassettre.github.io/341-work/hw-5)
 - Tim Kolberg [week-05-hw directory](https://github.com/timkolberg/341-work/tree/master/week-05-hw), [Live Website] 
 (https://timkolberg.github.io/341-work/week-05-hw)
+-Jessie Devine [Week 5 directory](https://github.com/jessie-devine/341-work/tree/master/week-05-hw), [Live Website](https://jessie-devine.github.io/341-work/week-05-hw)
