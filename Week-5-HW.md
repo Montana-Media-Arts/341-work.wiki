@@ -81,6 +81,7 @@ _Please add your submission links here._
 - Stephen Round: [week-5-hw Directory](https://github.com/StephenRound/341-work/tree/master/week-05-hw), [Live website](https://stephenround.github.io/341-work/week-05-hw/)
 - Aspen Runkel: [week-05-hw Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-05-hw), [Live Website](http://aspen-runkel.github.io/mart341-S17/week-05-hw)
 - Marc Hendrickson: [HW-05 Readme](https://github.com/marchendrickson/341-work/tree/master/HW-05), [Live Website](https://marchendrickson.github.io/341-work/HW-05/)
+- Zachary Krell: [week-05-hw Directory](https://github.com/ZachKrell/341-work/tree/master/week-05-hm), [Live Website](https://zachkrell.github.io/341-work/week-05-hm)
 
 
 
