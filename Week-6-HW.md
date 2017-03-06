@@ -1,0 +1,40 @@
+# Final HTML-Only HW Assignment
+
+- Create a multi-page site in a single directory.
+    - Name this directory along the lines of `HW-6`.
+- The theme for your content is up to you. However, this site should be united through a single concept that drives the presentation of the content.
+    - A friendly dog.
+    - The absurdity of life.
+    - Your pet rock garden.
+    - Your love of sleet.
+    - Etc.
+- This site should include:
+    - an `index.html`. This is your main landing page.
+        - This page will be in the top-level of your `HW-6/` directory.
+        - This should be a simple, well formatted page.
+        - With a top-level heading,
+        - a description of the site,
+        - and an image representing the fansical topic/information.
+        - As well as links to the other pages (using relative links).
+    - A video page where you present a self-hosted video.
+        - This should be a video that you own the copyright to or that is in "fair public use".
+        - Additionally this page should include headings, descriptions, etc.
+        - Test this page on multiple computers and browsers to make sure it works.
+    - A second video page where you include a YouTube or Vimeo video.
+        - Again this should include additional content to bring meaning to the video.
+    - A "contact page" that includes a google map of your house, work, or the school.
+        - You will use the `<iframe>` element to do this.
+        - This page should also include contact information using the correct elements.
+        - This page should also have a simple form where the user could supply their name and e-mail address for a "mailing list".
+    - A "purchase page" or "questionnaire page" where you create a multi-section form.
+    - One page should include a link to an external website.
+- Additionally;
+    - Use the `<div>` element to organize various portions of your pages.
+    - Use unique `<id>` attributes for important elements.
+    - Include metadata on each page.
+    - Use correct block-level elements, as well as inline/semantic markup elements.
+
+
+## Homework Submissions
+
+_Place your name, and a link to your blog/README.md and to your HTML site_
