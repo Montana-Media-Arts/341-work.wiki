@@ -84,6 +84,7 @@ _Please add your submission links here._
 - Zachary Krell: [week-05-hw Directory](https://github.com/ZachKrell/341-work/tree/master/week-05-hm), [Live Website](https://zachkrell.github.io/341-work/week-05-hw)
 - Sierra Shaw; [week-o5-hw Directory](https://github.com/MistaSierra/341-work/tree/master/week-05-hw). [Live Website] (https://MistaSierra.github.io/341-work/week-05-hw)
 - Karli Cotton: [week-05-hw Directory](https://github.com/kccotton/341-work/tree/master/week-05-hw), [Live Website](https://kccotton.github.io/341-work/week-05-hw/)
+- Shelby Swanson [week-05-HW](https://github.com/shelbsjean/340-work/tree/master/week-05-hw), [Live Website](https://shelbsjean.github.io/340-work/week-05-hw/index.html)
 
 
 
