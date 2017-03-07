@@ -96,4 +96,4 @@ _Please add your submission links here._
 - Jessie Devine [Week 5 Directory](https://github.com/jessie-devine/341-work/tree/master/week-05-hw), [Live Website](https://jessie-devine.github.io/341-work/week-05-hw)
 - Micah Pengilly: [Week 5 Directory](https://github.com/mcpengilly/341-work/tree/master/week-05-hw), [Live Website](https://mcpengilly.github.io/341-work/week-05-hw/)
 - Jacob Williams: [Week 5 Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-5), [Live Website](https://jaketheflare.github.io/341-work/HW-5/index.html)
--Olivia Gomes: [Week 5 Directory] (https://github.com/livgomes/week-05-hw.git), [Live Website] (https://livgomes.github.io/week-05-hw/index.html)
+- Olivia Gomes: [Week 5 Directory] (https://github.com/livgomes/week-05-hw.git), [Live Website] (https://livgomes.github.io/week-05-hw/index.html)
