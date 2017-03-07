@@ -85,7 +85,7 @@ _Please add your submission links here._
 - Sierra Shaw; [week-o5-hw Directory](https://github.com/MistaSierra/341-work/tree/master/week-05-hw). [Live Website] (https://MistaSierra.github.io/341-work/week-05-hw)
 - Karli Cotton: [week-05-hw Directory](https://github.com/kccotton/341-work/tree/master/week-05-hw), [Live Website](https://kccotton.github.io/341-work/week-05-hw/)
 - Shelby Swanson [week-05-HW Directory](https://github.com/shelbsjean/340-work/tree/master/week-05-hw), [Live Website](https://shelbsjean.github.io/340-work/week-05-hw/index.html)
-
+- Valerie Rinder [week-05-HW Directory](https://github.com/ARoomFullofBees/341-work/tree/master/week-05), [Live Website](https://aroomfullofbees.github.io/341-work/week-05/)
 
 
 ## Section 51
