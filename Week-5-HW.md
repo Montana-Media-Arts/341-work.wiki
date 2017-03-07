@@ -87,6 +87,7 @@ _Please add your submission links here._
 - Shelby Swanson [week-05-HW Directory](https://github.com/shelbsjean/340-work/tree/master/week-05-hw), [Live Website](https://shelbsjean.github.io/340-work/week-05-hw/index.html)
 - Valerie Rinder [week-05-HW Directory](https://github.com/ARoomFullofBees/341-work/tree/master/week-05), [Live Website](https://aroomfullofbees.github.io/341-work/week-05/)
 - Hyein Kang [week-05-HW Directory](https://github.com/hyeink/341-work/tree/master/week-05-hw), [Live Website] (https://hyeink.github.io/341-work/week-05-hw/)
+- David Cowan [Homework-Week-05A](https://github.com/DaveCowan636/Homework-Week-05A), [Live Website] https://davecowan636.github.io/Homework-Week-05A/
 
 
 ## Section 51
