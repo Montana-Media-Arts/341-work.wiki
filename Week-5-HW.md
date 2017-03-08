@@ -92,6 +92,7 @@ _Please add your submission links here._
 - China Wendell [Week-05-HW Directory](https://github.com/misschinatown/341-work/tree/master/HW05), [Live Website](https://misschinatown.github.io/341-work/HW05/index.html)
 - Emily Griffin: [Week 5 Directory](https://github.com/egriffin2/341-work/tree/master/HW-5), [Live website](https://egriffin2.github.io/341-work/HW-5/)
 - Jackson Wagner: [Week 5 Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-05-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-05-assignment/)
+- Shanelle Parker: [Week 5 Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-05-assignment), [Live Website] (https://shanellerparker.github.io/341-Homework/week-05-assignment/)
 
 ## Section 51
 - Olivia Coleman: [HW 5 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-05), [Live Website](https://oliviacoleman.github.io/341-Work/hw-05/)
