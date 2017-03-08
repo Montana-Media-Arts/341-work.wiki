@@ -35,7 +35,15 @@
     - Use correct block-level elements, as well as inline/semantic markup elements.
 
 
-#Submissions
 
-_Place your name, and a link to your blog/README.md and to your HTML site_
-___________________
+----------------
+
+# Submissions
+
+_Please add your submission links here._
+
+## Section 50 (Moles)
+John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
+
+## Section 51 (Evans)
+Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
