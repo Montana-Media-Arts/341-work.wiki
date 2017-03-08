@@ -89,6 +89,7 @@ _Please add your submission links here._
 - Hyein Kang [week-05-HW Directory](https://github.com/hyeink/341-work/tree/master/week-05-hw), [Live Website] (https://hyeink.github.io/341-work/week-05-hw/)
 - David Cowan [Homework-Week-05A](https://github.com/DaveCowan636/Homework-Week-05A), [Live Website](https://davecowan636.github.io/Homework-Week-05A/)
 - Mason Birgenheier [Week-05-HW Directory](https://github.com/mason-birgenheier/341-Work/tree/master/week%205), [Live Website](https://mason-birgenheier.github.io/341-work/week%205/)
+- China Wendell [Week-05-HW Directory](https://github.com/misschinatown/341-work/tree/master/HW05), [Live Website](https://misschinatown.github.io/341-work/HW05/index.html)
 
 ## Section 51
 - Olivia Coleman: [HW 5 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-05), [Live Website](https://oliviacoleman.github.io/341-Work/hw-05/)
