@@ -35,6 +35,7 @@
     - Use correct block-level elements, as well as inline/semantic markup elements.
 
 
-## Homework Submissions
+#Submissions
 
 _Place your name, and a link to your blog/README.md and to your HTML site_
+___________________
