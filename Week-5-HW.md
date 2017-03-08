@@ -91,6 +91,7 @@ _Please add your submission links here._
 - Mason Birgenheier [Week-05-HW Directory](https://github.com/mason-birgenheier/341-Work/tree/master/week%205), [Live Website](https://mason-birgenheier.github.io/341-work/week%205/)
 - China Wendell [Week-05-HW Directory](https://github.com/misschinatown/341-work/tree/master/HW05), [Live Website](https://misschinatown.github.io/341-work/HW05/index.html)
 - Emily Griffin: [Week 5 Directory](https://github.com/egriffin2/341-work/tree/master/HW-5), [Live website](https://egriffin2.github.io/341-work/HW-5/)
+-Jackson Wagner: [Week 5 Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-05-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-05-assignment/)
 
 ## Section 51
 - Olivia Coleman: [HW 5 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-05), [Live Website](https://oliviacoleman.github.io/341-Work/hw-05/)
@@ -105,4 +106,3 @@ _Please add your submission links here._
 - Marcus Milyko: [Week 5 Directory] (https://github.com/akasharose/MART341_WebDev/tree/master/week_05_homework), [Live Website] (https://akasharose.github.io/MART341_WebDev/week_05_homework/index.html)
 - Marc Lenahan: [Week 5 Directory] (https://github.com/MarcLenahan/341-work/tree/master/HW-5), [Live Website] (https://marclenahan.github.io/341-work/HW-5/)
 -Ellen Kuehl: [Week 5 Directory] (https://github.com/ellenkuehl/341Work/tree/master/week-05-hw), [Live Website] (https://ellenkuehl.github.io/341Work/week-05-hw/)
--Jackson Wagner: [Week 5 Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-05-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-05-assignment/)
