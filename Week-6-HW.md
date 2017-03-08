@@ -2,7 +2,7 @@
 
 - Create a multi-page site in a single directory.
     - Name this directory along the lines of `HW-6`.
-- The theme for your content is up to you. However, this site should be united through a single concept that drives the presentation of the content.
+- The theme for your content is up to you. However, this site should be united through a single concept that drives the presentation of the content. For example:
     - A friendly dog.
     - The absurdity of life.
     - Your pet rock garden.
