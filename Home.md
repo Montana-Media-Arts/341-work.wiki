@@ -27,6 +27,6 @@ _Please add your submission links here._
 
 
 ## Section 50 (Moles)
-John Doe: [HW 6 Repo Directory](www.google.com), [Live Website](www.bing.com)
+John Doe: [HW 6 Repo Directory](http://www.google.com), [Live Website](www.bing.com)
 ## Section 51 (Evans)
 Jane Doe: [HW 6 Repo Directory](www.google.com), [Live Website](www.bing.com)
