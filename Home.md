@@ -18,3 +18,15 @@ A big part of learning in this course is learning from each other. So share your
 
 ## Resources
 Please feel free to edit the [Resources Wiki Page](https://github.com/Montana-Media-Arts/341-work/wiki/Resources) with resources that others in the class might find helpful. If you do this, please also add a new issue in order to let everyone know. 
+
+----------------
+
+# Submissions
+
+_Please add your submission links here._
+
+
+## Section 50 (Moles)
+John Doe: [HW 6 Repo Directory](www.google.com), [Live Website](www.bing.com)
+## Section 51 (Evans)
+Jane Doe: [HW 6 Repo Directory](www.google.com), [Live Website](www.bing.com)
