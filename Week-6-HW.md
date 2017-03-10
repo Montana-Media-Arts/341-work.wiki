@@ -44,6 +44,7 @@ _Please add your submission links here._
 
 ## Section 50 (Moles)
 John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
+- Marc Hendrickson [HW 06 Directory](https://github.com/marchendrickson/341-work/tree/master/HW-06), [Live Website](https://marchendrickson.github.io/341-work/HW-06/)
 
 ## Section 51 (Evans)
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
