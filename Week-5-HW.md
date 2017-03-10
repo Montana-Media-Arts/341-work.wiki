@@ -95,6 +95,7 @@ _Please add your submission links here._
 - Shanelle Parker: [Week 5 Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-05-assignment), [Live Website] (https://shanellerparker.github.io/341-Homework/week-05-assignment/)
 
 ## Section 51
+- Justine Evans: [HW 5 Repo Directory](https://github.com/JustineEvansUM/341-work/tree/master/Week-05-Assignment), [Live Website](https://justineevansum.github.io/341-work/Week-05-Assignment/)
 - Olivia Coleman: [HW 5 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-05), [Live Website](https://oliviacoleman.github.io/341-Work/hw-05/)
 - Victoria Lassettre [HW 5 Directory](https://github.com/VictoriaLassettre/341-work/tree/master/hw-5), [Live Website](https://victorialassettre.github.io/341-work/hw-5)
 - Tim Kolberg [week-05-hw directory](https://github.com/timkolberg/341-work/tree/master/week-05-hw), [Live Website] 
