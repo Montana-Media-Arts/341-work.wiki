@@ -108,3 +108,4 @@ _Please add your submission links here._
 - Marcus Milyko: [Week 5 Directory] (https://github.com/akasharose/MART341_WebDev/tree/master/week_05_homework), [Live Website] (https://akasharose.github.io/MART341_WebDev/week_05_homework/index.html)
 - Marc Lenahan: [Week 5 Directory] (https://github.com/MarcLenahan/341-work/tree/master/HW-5), [Live Website] (https://marclenahan.github.io/341-work/HW-5/)
 - Ellen Kuehl: [Week 5 Directory] (https://github.com/ellenkuehl/341Work/tree/master/week-05-hw), [Live Website] (https://ellenkuehl.github.io/341Work/week-05-hw/)
+- Haley Tatalovich: [Week 5 Directory] (https://github.com/HaleyTat/341-work/tree/master/week-05-assignment), [Live Website] (https://haleytat.github.io/341-work/week-05-assignment/index.html)
