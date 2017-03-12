@@ -48,3 +48,4 @@ John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 
 ## Section 51 (Evans)
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
+- Olivia Coleman [Hw 6 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-06), [Live Website](https://oliviacoleman.github.io/341-Work/hw-06/)
