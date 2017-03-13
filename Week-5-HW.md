@@ -94,6 +94,7 @@ _Please add your submission links here._
 - Jackson Wagner: [Week 5 Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-05-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-05-assignment/)
 - Shanelle Parker: [Week 5 Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-05-assignment), [Live Website] (https://shanellerparker.github.io/341-Homework/week-05-assignment/)
 - Cody Decker: [Week 5 Directory] (https://github.com/CRDecker96/WebDev341/blob/master/week-5/), [Live Website] (https://crdecker96.github.io/WebDev341/week-5)
+
 ## Section 51
 - Justine Evans: [HW 5 Repo Directory](https://github.com/JustineEvansUM/341-work/tree/master/Week-05-Assignment), [Live Website](https://justineevansum.github.io/341-work/Week-05-Assignment/)
 - Olivia Coleman: [HW 5 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-05), [Live Website](https://oliviacoleman.github.io/341-Work/hw-05/)
