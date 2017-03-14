@@ -60,3 +60,4 @@ Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 - Victoria Lassettre [HW 6 Repo Directory](https://github.com/VictoriaLassettre/341-work/tree/master/hw-6), [Live Website](https://victorialassettre.github.io/341-work/hw-6/)
 - Jacob Williams [HW 6 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-6), [Live Website](https://jaketheflare.github.io/341-work/HW-6/index.html)
 - Marcus Milyko [HW 6 Repo Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_06_homework), [Live Website](https://akasharose.github.io/MART341_WebDev/week_06_homework/index.html)
+- Tim Kolberg [HW 6 Repo Directory](https://github.com/timkolberg/341-work/tree/master/week-06-hw), [Live Website](https://timkolberg.github.io/341-work/week-06-hw)
