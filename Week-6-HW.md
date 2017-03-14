@@ -50,7 +50,7 @@ John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 - Tylissa Gordon [HW 6 Repo Directory](https://github.com/gordonty/341-work/tree/master/Week-6-hw), [Live Website](https://gordonty.github.io/341-work/week-6-hw/)
 - Shelby Swanson [Hw 06 Repo Directory](https://github.com/shelbsjean/340-work/tree/master/week-06-hw), [Live Website] (https://shelbsjean.github.io/340-work/week-06-hw/)
 - Karli Cotton [HW 06 Repo Directory](https://github.com/kccotton/341-work/tree/master/week-06-hw), [Live Website](https://kccotton.github.io/341-work/week-06-hw/)
-- Aspen Runkel [HW 06 Repo Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-06-hw), [Live Website](http://aspen-runkel.github.io/mart341-s17/week-06-hw/)
+- Aspen Runkel [HW 06 Repo Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-06-hw), [Live Website](http://aspen-runkel.github.io/mart341-S17/week-06-hw/)
 
 ## Section 51 (Evans)
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
