@@ -47,6 +47,7 @@ John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 - Marc Hendrickson [HW 06 Directory](https://github.com/marchendrickson/341-work/tree/master/HW-06), [Live Website](https://marchendrickson.github.io/341-work/HW-06/)
 - Stephen Round [HW 6 Repo Directory](https://github.com/StephenRound/MAR440/tree/master/week6hw), [Live Website](https://stephenround.github.io/MAR440/week6hw/)
 - China Wendell [HW 06 Repo Directory](https://github.com/misschinatown/341-work/tree/master/HW06), [Live Website](https://misschinatown.github.io/341-work/HW06/index.html)
+- Tylissa Gordon [HW 6 Repo Directory](https://github.com/gordonty/341-work/tree/master/Week-6-hw), [Live Website](https://gordonty.github.io/341-work/week-6-hw/)
 
 ## Section 51 (Evans)
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
