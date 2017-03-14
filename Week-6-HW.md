@@ -54,7 +54,7 @@ John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 - Shanelle Parker [HW 06 Repo Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-06-homework), [Live Website] (https://shanellerparker.github.io/341-Homework/week-06-homework/)
 - Jackson Wagner [HW 06 Repo Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-06-assignment), [Live Website] (https://jackson-wagner.github.io/340-work/week-06-assignment/)
 - Valerie Rinder [HW 06 Repo Directory] (https://github.com/ARoomFullofBees/341-work/tree/master/HW-06), [Live Website] (https://aroomfullofbees.github.io/341-work/HW-06/)
-- Laura Sugiyama [HW 06 Repo Directory] (https://github.com/laurasugi/HW-6) [Live Website] (https://laurasugi.github.io/HW-6/)
+- Laura Sugiyama [HW 06 Repo Directory] (https://github.com/laurasugi/HW-6) [Live Website] (https://laurasugi.github.io/HW-6/Index.html)
 
 ## Section 51 (Evans)
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
