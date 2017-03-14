@@ -58,3 +58,4 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 - Joe Kinner: [webpage] (https://github.com/joekinner/341-work/blob/master/Week-03-hw/index.html) - [Week 3 Directory]
 - Jackson Carol: [webpage] (https://jackcarol59.github.io/MART-341-Work/Week-03-HW/index.html) - [Week 3 Directory] (https://github.com/JackCarol59/MART-341-Work/tree/master/Week-03-HW)
 - Haley Tatalovich: [webpage] (https://haleytat.github.io/341-work/week-03-assignment/index.html) - [Week 3 Directory] (https://github.com/HaleyTat/341-work/tree/master/week-03-assignment)
+- Dylan McClean [webpage](https://dylan-mcclean.github.io/341-Work/Week-3/) - [Week 3 Directory] (https://github.com/Dylan-McClean/341-Work/tree/master/Week-3)
