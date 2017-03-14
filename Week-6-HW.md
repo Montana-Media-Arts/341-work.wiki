@@ -55,3 +55,4 @@ John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
 - Olivia Coleman [HW 6 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-06), [Live Website](https://oliviacoleman.github.io/341-Work/hw-06/)
 - Victoria Lassettre [HW 6 Repo Directory](https://github.com/VictoriaLassettre/341-work/tree/master/hw-6), [Live Website](https://victorialassettre.github.io/341-work/hw-6/)
+- Jacob Williams [HW 6 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-6), [Live Website]
