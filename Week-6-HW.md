@@ -66,3 +66,4 @@ Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 - Tim Kolberg [HW 6 Repo Directory](https://github.com/timkolberg/341-work/tree/master/week-06-hw), [Live Website](https://timkolberg.github.io/341-work/week-06-hw)
 - Olivia Gomes [HW 6 Repo Directory] (https://github.com/livgomes/week-06-hw.git), [Live Website] (https://livgomes.github.io/week-06-hw/.)
 - Marc Lenahan [HW 6 Repo Directory](https://github.com/MarcLenahan/341-work/tree/master/HW-6), [Live Website](https://marclenahan.github.io/341-work/HW-6/)
+- Micah Pengilly [HW 6 Repo Directory](https://github.com/mcpengilly/341-work/tree/master/week-06-hw), [Live Website](https://mcpengilly.github.io/341-work/week-06-hw/)
