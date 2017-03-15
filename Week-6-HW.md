@@ -56,7 +56,7 @@ John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.
 - Valerie Rinder [HW 06 Repo Directory] (https://github.com/ARoomFullofBees/341-work/tree/master/HW-06), [Live Website] (https://aroomfullofbees.github.io/341-work/HW-06/)
 - Laura Sugiyama [HW 06 Repo Directory] (https://github.com/laurasugi/HW-6) [Live Website] (https://laurasugi.github.io/HW-6/Index.html)
 - Sierra Shaw [HW 06 REPO Directory](https://github.com/MistaSierra/341-work/tree/master/week-06-hw), [Live Website](http://MistaSierra.github.io/341-work/week-06-hw/)
-- Mason Birgenheier [HW 06 Directory](https://github.com/mason-birgenheier/341-Work/tree/master/Week%206), [Live Website](http://mason-birgenheier.github.io/341-Work/Week-6)
+- Mason Birgenheier [HW 06 Directory](https://github.com/mason-birgenheier/341-Work/tree/master/Week%206), [Live Website](http://mason-birgenheier.github.io/341-Work/Week%206/i)
 ## Section 51 (Evans)
 Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
 - Olivia Coleman [HW 6 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-06), [Live Website](https://oliviacoleman.github.io/341-Work/hw-06/)
