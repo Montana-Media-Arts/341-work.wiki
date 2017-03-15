@@ -58,6 +58,7 @@ _Please add your submission links here._
 - Sierra Shaw [HW 06 REPO Directory](https://github.com/MistaSierra/341-work/tree/master/week-06-hw), [Live Website](http://MistaSierra.github.io/341-work/week-06-hw/)
 - Mason Birgenheier [HW 06 Directory](https://github.com/mason-birgenheier/341-Work/tree/master/Week%206), [Live Website](http://mason-birgenheier.github.io/341-Work/Week%206/)
 - Emily Griffin [HW 06 Directory](https://github.com/egriffin2/341-work/tree/master/HW-6), [Live Website](https://egriffin2.github.io/341-work/HW-6/index.html)
+- Hyein Kang [HW 06 Directory](https://github.com/hyeink/341-Work2/tree/master/HW-6), [Live Website](https://hyeink.github.io/341-Work2/HW-6/)
 
 ## Section 51 (Evans)
 - Jane Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
