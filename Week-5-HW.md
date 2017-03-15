@@ -82,7 +82,7 @@ _Please add your submission links here._
 - Aspen Runkel: [week-05-hw Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-05-hw), [Live Website](http://aspen-runkel.github.io/mart341-S17/week-05-hw)
 - Marc Hendrickson: [HW-05 Readme](https://github.com/marchendrickson/341-work/tree/master/HW-05), [Live Website](https://marchendrickson.github.io/341-work/HW-05/)
 - Zachary Krell: [week-05-hw Directory](https://github.com/ZachKrell/341-work/tree/master/week-05-hm), [Live Website](https://zachkrell.github.io/341-work/week-05-hm/)
-- Sierra Shaw; [week-o5-hw Directory](https://github.com/MistaSierra/341-work/tree/master/week-05-hw). [Live Website](https://MistaSierra.github.io/341-work/week-05-hw)
+- Sierra Shaw; [week-o5-hw Directory](https://github.com/MistaSierra/341-work/tree/master/week-05-hw), [Live Website](https://MistaSierra.github.io/341-work/week-05-hw)
 - Karli Cotton: [week-05-hw Directory](https://github.com/kccotton/341-work/tree/master/week-05-hw), [Live Website](https://kccotton.github.io/341-work/week-05-hw/)
 - Shelby Swanson [week-05-HW Directory](https://github.com/shelbsjean/340-work/tree/master/week-05-hw), [Live Website](https://shelbsjean.github.io/340-work/week-05-hw/index.html)
 - Valerie Rinder [week-05-HW Directory](https://github.com/ARoomFullofBees/341-work/tree/master/week-05), [Live Website](https://aroomfullofbees.github.io/341-work/week-05/)
@@ -91,8 +91,8 @@ _Please add your submission links here._
 - Mason Birgenheier [Week-05-HW Directory](https://github.com/mason-birgenheier/341-Work/tree/master/week%205), [Live Website](https://mason-birgenheier.github.io/341-work/week%205/)
 - China Wendell [Week-05-HW Directory](https://github.com/misschinatown/341-work/tree/master/HW05), [Live Website](https://misschinatown.github.io/341-work/HW05/index.html)
 - Emily Griffin: [Week 5 Directory](https://github.com/egriffin2/341-work/tree/master/HW-5), [Live website](https://egriffin2.github.io/341-work/HW-5/)
-- Jackson Wagner: [Week 5 Directory] (https://github.com/jackson-wagner/340-work/tree/master/week-05-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-05-assignment/)
-- Shanelle Parker: [Week 5 Directory] (https://github.com/shanellerparker/341-Homework/tree/master/week-05-assignment), [Live Website](https://shanellerparker.github.io/341-Homework/week-05-assignment/)
+- Jackson Wagner: [Week 5 Directory](https://github.com/jackson-wagner/340-work/tree/master/week-05-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-05-assignment/)
+- Shanelle Parker: [Week 5 Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-05-assignment), [Live Website](https://shanellerparker.github.io/341-Homework/week-05-assignment/)
 - Cody Decker: [Week 5 Directory](https://github.com/CRDecker96/WebDev341/blob/master/week-5/), [Live Website](https://crdecker96.github.io/WebDev341/week-5)
 
 ## Section 51
@@ -110,4 +110,4 @@ _Please add your submission links here._
 - Marc Lenahan: [Week 5 Directory](https://github.com/MarcLenahan/341-work/tree/master/HW-5), [Live Website](https://marclenahan.github.io/341-work/HW-5/)
 - Ellen Kuehl: [Week 5 Directory](https://github.com/ellenkuehl/341Work/tree/master/week-05-hw), [Live Website](https://ellenkuehl.github.io/341Work/week-05-hw/)
 - Haley Tatalovich: [Week 5 Directory](https://github.com/HaleyTat/341-work/tree/master/week-05-assignment), [Live Website](https://haleytat.github.io/341-work/week-05-assignment/index.html)
--Jackson Carol [Week 5 Directory] (https://github.com/JackCarol59/MART-341-Work/tree/master/Week-05-HW), [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-05-HW/index.html)
+- Jackson Carol [Week 5 Directory](https://github.com/JackCarol59/MART-341-Work/tree/master/Week-05-HW), [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-05-HW/index.html)
