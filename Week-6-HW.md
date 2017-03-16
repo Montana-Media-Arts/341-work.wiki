@@ -43,6 +43,7 @@
 _Please add your submission links here._
 
 ## Section 50 (Moles)
+- Katherine Cier: [HW 06 Directory](https://github.com/katecier/340-work/tree/master/week-06-hw), [Live Website](https://katecier.github.io/340-work/week-06-hw/)
 - John Doe [HW 6 Repo Directory](https://google.com), [Live Website](https://bing.com)
 - Marc Hendrickson [HW 06 Directory](https://github.com/marchendrickson/341-work/tree/master/HW-06), [Live Website](https://marchendrickson.github.io/341-work/HW-06/)
 - Stephen Round [HW 6 Repo Directory](https://github.com/StephenRound/MAR440/tree/master/week6hw), [Live Website](https://stephenround.github.io/MAR440/week6hw/)
