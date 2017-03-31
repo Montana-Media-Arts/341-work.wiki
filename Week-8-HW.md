@@ -138,7 +138,7 @@ _Please add your submission links here._
 
 ## Section 50 (Moles)
 
--
+- Tylissa Gordon [HW 8 Repo Directory](https://github.com/gordonty/341-work/tree/master/week-8-hw), [live Website](https://gordonty.github.io/341-work/week-8-hw/)
 
 
 
