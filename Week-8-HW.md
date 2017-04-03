@@ -141,6 +141,7 @@ _Please add your submission links here._
 - Tylissa Gordon [HW 8 Repo Directory](https://github.com/gordonty/341-work/tree/master/week-8-hw), [live Website](https://gordonty.github.io/341-work/week-8-hw/)
 - Katherine Cier [HW 8 Repo Directory](https://github.com/katecier/340-work/tree/master/week-08-hw), [live Website](https://katecier.github.io/340-work/week-08-hw/)
 - Stephen Round [HW 8 Repo Directory](https://github.com/StephenRound/341work/tree/master/week-08#decoration), [Live Website](https://stephenround.github.io/341work/week-08/)
+- Karli Cotton [HW 8 Repo Directory](https://github.com/kccotton/341-work/tree/master/week-08-hw), [Live Website](https://kccotton.github.io/341-work/week-08-hw/)
 
 
 
