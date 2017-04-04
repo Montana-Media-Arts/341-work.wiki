@@ -154,4 +154,4 @@ _Please add your submission links here._
 
 - Olivia Coleman [HW 8 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-08), [Live Website](https://oliviacoleman.github.io/341-Work/hw-08/)
 - Jacob Williams [HW 8 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-8), [Live Website](https://jaketheflare.github.io/341-work/HW-8/index.html)
-- Tim Kolberg [HW 8 Repo Dir](https://github.com/timkolberg/341-work/tree/master/week-08-hw), [Live Website] (https://timkolberg.github.io/341-work/week-08-hw/index.html)
+- Tim Kolberg [HW 8 Repo Dir](https://github.com/timkolberg/341-work/tree/master/week-08-hw), [Live Website](https://timkolberg.github.io/341-work/week-08-hw/index.html)
