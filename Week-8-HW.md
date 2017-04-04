@@ -152,3 +152,4 @@ _Please add your submission links here._
 ## Section 51 (Evans)
 
 - Olivia Coleman [HW 8 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-08), [Live Website](https://oliviacoleman.github.io/341-Work/hw-08/)
+- Jacob Williams [HW 8 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-8), [Live Website](https://jaketheflare.github.io/341-work/HW-8/index.html)
