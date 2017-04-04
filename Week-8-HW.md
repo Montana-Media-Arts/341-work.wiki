@@ -146,6 +146,7 @@ _Please add your submission links here._
 - Sierra Shaw [HW 08 Repo Directory](https://github.com/MistaSierra/341-work/tree/master/week-08-hw), ["Live" Website](https://MistaSierra.github.io/341-work/week-08-hw/)
 - Hyein Kang [HW 08 Repo Directory](https://github.com/hyeink/341-Work2/tree/master/HW-8), [Live Website](https://hyeink.github.io/341-Work2/HW-8/)
 - Aspen Runkel [HW 08 Repo Directory](https://github.com/aspen-runkel/mart341-S17/tree/master/week-08-hw), [Live Website](https://aspen-runkel.github.io/mart341-S17/week-08-hw)
+- Zachary Krell [HW 08 Repo Directory](https://github.com/ZachKrell/341-work/tree/master/Week-08-HW), [Live Website](https://zachkrell.github.io/341-work/Week-08-HW/)
 
 
 
