@@ -59,3 +59,4 @@ Please add your submission under your Section heading:
 - Jackson Carol [markdown readme] (https://github.com/JackCarol59/MART-341-Work/tree/master/Week-02-hw)
 - Dylan McClean [markdown readme] (https://github.com/Dylan-McClean/341-Work/tree/master/Week-2)
 - Loren LaValley [markdown readme](https://github.com/lrjlavalley222/341HW/tree/master/week-02)
+- Dayna Groendyke [markdown readme](https://github.com/daynagroendyke/341-work/tree/master/week-02-assignment)
