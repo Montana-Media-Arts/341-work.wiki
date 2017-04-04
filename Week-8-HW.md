@@ -143,6 +143,7 @@ _Please add your submission links here._
 - Stephen Round [HW 8 Repo Directory](https://github.com/StephenRound/341work/tree/master/week-08#decoration), [Live Website](https://stephenround.github.io/341work/week-08/)
 - Karli Cotton [HW 8 Repo Directory](https://github.com/kccotton/341-work/tree/master/week-08-hw), [Live Website](https://kccotton.github.io/341-work/week-08-hw/)
 - Marc Hendrickson [HW 08 Repo Directory](https://github.com/marchendrickson/341-work/tree/master/HW-08), [Live Website](https://marchendrickson.github.io/341-work/HW-08/)
+- Sierra Shaw [HW 08 Repo Directory](https://github.com/MistaSierra/341-work/tree/master/week-08-hw), ["Live" Website](https://MistaSierra.github.io/341-work/week-08-hw/)
 
 
 
