@@ -1,0 +1,64 @@
+# Simple Layout Design and Development
+
+_Due: Monday, April 10th_
+
+For this assignment you are to explore the techniques introduced this week;
+
+- The Box Model
+    - Padding
+    - Margin
+    - Border
+- z-index
+- Display
+- Position
+- Float & Clear
+
+With these techniques, you should create a simple web page that contains;
+
+- header
+    - with a basic page title & logo
+    - with a horizontal navigation bar
+        - which has at least one dropdown menu
+- main content
+    - You can choose to have a two column main section with;
+        - "main content" via text
+        - some sort of "side" content
+            - either additional info
+            - highlighted content
+            - a side menu
+    - Or you can choose to create a multi-box layout (like in the Duckett), with;
+        - Small content boxes that use floats to create a grid type look.
+
+
+#### Additional Spec
+
+In addition to the main goals of the assignment, outlined above, you should continue to make calculated decisions with respect to;
+
+- a color palette
+    - please discuss your color palette choice in your readme
+- typography
+    - likewise, you should discuss your typography decisions in your readme.
+
+
+#### Help
+
+Remember to use all of your resources to research and complete this assignment.
+
+w3schools has quite a few resources on page layout and design. This is in addition to the course website and Duckett book. You should also poke around the web for additional help, as there is a wealth of information with respect to web design on the web.
+
+
+
+
+# SUBMISSIONS
+
+_Please add your submission links here._
+
+
+## Section 50 (Moles)
+
+-
+
+
+## Section 51 (Evans)
+
+-
