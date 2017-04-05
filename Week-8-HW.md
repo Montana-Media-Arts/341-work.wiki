@@ -159,4 +159,4 @@ _Please add your submission links here._
 - Alyssa Blank [HW 8 Repo Directory](https://github.com/AlyssaBlank/341-work/tree/master/week-08-hw), [Live Website](https://alyssablank.github.io/341-work/week-08-hw/)
 - Marcus Milyko [HW 8 Repo Directory](https://github.com/akasharose/MART341_WebDev/tree/master/week_08_homework), [Live Website](https://akasharose.github.io/MART341_WebDev/week_08_homework/index.html)
 - Victoria Lassettre [HW 8 Repo Directory](https://github.com/VictoriaLassettre/341-work/tree/master/hw-8), [Live Website](https://victorialassettre.github.io/341-work/hw-8/index.html)
--Olivia Gomes [HW 8 Repo Directory} (https://github.com/livgomes/week-08-Hw.git), [Live Website] (https://livgomes.github.io/week-08-Hw/index.html)
+- Olivia Gomes [HW 8 Repo Directory} (https://github.com/livgomes/week-08-Hw.git), [Live Website] (https://livgomes.github.io/week-08-Hw/index.html)
