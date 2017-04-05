@@ -149,6 +149,7 @@ _Please add your submission links here._
 - Zachary Krell [HW 08 Repo Directory](https://github.com/ZachKrell/341-work/tree/master/Week-08-HW), [Live Website](https://zachkrell.github.io/341-work/Week-08-HW/)
 - Valerie Rinder [HW 08 Repo Directory](https://github.com/ARoomFullofBees/341-work/tree/master/HW-08), [Live Website](https://aroomfullofbees.github.io/341-work/HW-08/)
 - Shanelle Parker [HW O8 Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-08-assignment), [Live Website](https://shanellerparker.github.io/341-Homework/week-08-assignment/)
+- Emily Griffin [HW O8 Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-8), [Live Website]()
 
 ## Section 51 (Evans)
 
