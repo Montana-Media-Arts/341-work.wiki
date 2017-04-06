@@ -37,7 +37,8 @@ There are a lot of new things this week. Please give yourself plenty of time to 
 (https://github.com/jackson-wagner/340-work/tree/master/week-03-assignment)
 - Emily Griffin: [webpage](https://egriffin2.github.io/341-work/week-03-hw/) - [Week 3 Directory](https://github.com/egriffin2/341-work/tree/master/week-03-hw)
 - Mason Birgenheier: [webpage](https://mason-birgenheier.github.io/341-Work/week%203/) - [Week 3 Directory] (https://github.com/mason-birgenheier/341-Work/tree/master/week%203/)
-- Ashlyn Lyons: [webpage](https://github.com/ashlynlyons13/341-work/blob/master/week-03/index.html)- [week 3 Directory](https://github.com/ashlynlyons13/341-work/blob/master/week-03)
+- Ashlyn Lyons: [webpage](https://github.com/ashlynlyons13/341-work/blob/master/week-03/index.html)- [week 3 Directory]
+(https://ashlynlyons13.github.io/341-work/week-03/)
 ## Evans - 
 - Michael Musick: [webpage](https://montana-media-arts.github.io/341-work/HW-Examples/week-03-hw/) - [Week 3 Directory](https://github.com/Montana-Media-Arts/341-work/tree/master/HW-Examples/week-03-hw)
 - Justine Evans: [webpage](https://justineevansum.github.io/341-work/Week-03-Assignment/) - [Week 3 Directory](https://github.com/JustineEvansUM/341-work/tree/master/Week-03-Assignment)
