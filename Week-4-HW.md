@@ -69,7 +69,7 @@ _Please add your submission links here._
 - David Cowan
 [Week-04-HW](https://github.com/DaveCowan636/Week-04-HW/tree/master)
 [Live Website](https://davecowan636.github.io/Week-04-HW/)
-- Ashlyn Lyons [live website] (https://ashlynlyons13.github.io/341-work/week-04) - [week 4 directory] (https://github.com/ashlynlyons13/341-work/tree/master/week-04)
+- Ashlyn Lyons; [HW 4 Repo directory](https://github.com/ashlynlyons13/341-work/tree/master/week-04) -[live website](https://ashlynlyons13.github.io/341-work/week-04) -  
 
 ## Section 51
 
