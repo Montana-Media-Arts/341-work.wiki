@@ -151,7 +151,7 @@ _Please add your submission links here._
 - Shanelle Parker [HW O8 Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-08-assignment), [Live Website](https://shanellerparker.github.io/341-Homework/week-08-assignment/)
 - Emily Griffin [HW O8 Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-8), [Live Website](https://egriffin2.github.io/341-work/HW-8/index.html)
 - Jackson Wagner [HW 08 Repo Directory](https://github.com/jackson-wagner/340-work/tree/master/week-08-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-08-assignment/)
-- Ashlyn Lyons [Hw 08 Repo Directory](https://github.com/ashlynlyons13/341-work/tree/master/week-08), [Live Website](https://ashlynlyons13.github.io/341-work/week-08/css/style.css/index.html)
+- Ashlyn Lyons [Hw 08 Repo Directory](https://github.com/ashlynlyons13/341-work/tree/master/week-08), [Live Website](https://ashlynlyons13.github.io/341-work/week-08)
 
 ## Section 51 (Evans)
 
