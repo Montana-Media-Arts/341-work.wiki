@@ -90,5 +90,5 @@ _Please add your submission links here._
 - Joe Kinner [Hw 4 Repo Directory](https://github.com/joekinner/341-work/tree/master/hw-4), [Live Website](file:///Users/JoeKinner/340-work/hw-4/index.html)
 - Jackson Carol [Hw 4 Repo Ditrectory](https://github.com/JackCarol59/MART-341-Work/tree/master/Week-04-HW) [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-04-HW/index.html)
 - Alyssa Blank [Hw 4 Repo Directory](https://github.com/AlyssaBlank/341-work/tree/master/week-04-hw), [Live Website](https://alyssablank.github.io/341-work/week-04-hw/)
-- Cathryn Haberman [Live Website](https://cathryn-haberman.github.io/341_work/week-04-hw/index.html)
+- Cathryn Haberman [HW 4 Repo Directory](https://github.com/cathryn-haberman/341_work/tree/master/week-03-hw), [Live Website](https://cathryn-haberman.github.io/341_work/week-04-hw/index.html)
 - Dylan McClean;[Hw 4 Repo Directory](https://github.com/Dylan-McClean/341-Work/tree/master/Week-4), [Live Website](https://dylan-mcclean.github.io/341-Work/Week-4/index.html)
