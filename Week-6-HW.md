@@ -76,4 +76,4 @@ _Please add your submission links here._
 - David Cowan [HW 6 Repo Directory](https://github.com/DaveCowan636/Homework-Week-06), [Live Website](https://davecowan636.github.io/Homework-Week-06/)
 - Haley Tatalovich [HW 6 Repo Directory](https://github.com/HaleyTat/341-work/tree/master/week-06-assignment), [Live Website](https://haleytat.github.io/341-work/week-06-assignment/index.html)
 - Cathryn Haberman-Fake [Live Website](https://cathryn-haberman.github.io/341_work/week-06-hw/index.html)
-- Jessie Devine [HW 6 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-06-hw), [Live Website](https://jessie-devine.github.io/341-work/week-06/index.html)
+- Jessie Devine [HW 6 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-06-hw), [Live Website](https://jessie-devine.github.io/341-work/week-06-hw/)
