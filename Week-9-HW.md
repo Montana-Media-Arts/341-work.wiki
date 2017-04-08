@@ -56,7 +56,7 @@ _Please add your submission links here._
 
 ## Section 50 (Moles)
 
-- Marc Hendrickson [Live Website](https://marchendrickson.github.io/341-work/HW-09/index.html),
+- 
 
 
 ## Section 51 (Evans)
