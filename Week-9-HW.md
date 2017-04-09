@@ -57,7 +57,7 @@ _Please add your submission links here._
 ## Section 50 (Moles)
 
 - Stephen Round - [Repo](https://github.com/StephenRound/341work/tree/master/week-09) - [Live Website](https://stephenround.github.io/341work/week-09/)
-
+- Tylissa Gordon [repo](https://github.com/gordonty/341-work/tree/master/week-9-hw) [website](https://gordonty.github.io/341-work/week-9-hw/)
 ## Section 51 (Evans)
 
 -
