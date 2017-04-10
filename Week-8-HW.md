@@ -152,6 +152,7 @@ _Please add your submission links here._
 - Emily Griffin [HW O8 Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-8), [Live Website](https://egriffin2.github.io/341-work/HW-8/index.html)
 - Jackson Wagner [HW 08 Repo Directory](https://github.com/jackson-wagner/340-work/tree/master/week-08-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-08-assignment/)
 - Ashlyn Lyons [Hw 08 Repo Directory](https://github.com/ashlynlyons13/341-work/tree/master/week-08), [Live Website](https://ashlynlyons13.github.io/341-work/week-08)
+- Shelby Swanson [HW 08 Repo Directory](https://github.com/shelbsjean/340-work/tree/master/week-08-hw), [Live Website](https://shelbsjean.github.io/340-work/week-08-hw/)
 
 ## Section 51 (Evans)
 
