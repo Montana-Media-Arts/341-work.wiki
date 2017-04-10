@@ -59,7 +59,7 @@ _Please add your submission links here._
 - Stephen Round - [Repo](https://github.com/StephenRound/341work/tree/master/week-09) - [Live Website](https://stephenround.github.io/341work/week-09/)
 - Tylissa Gordon [repo](https://github.com/gordonty/341-work/tree/master/week-9-hw) [website](https://gordonty.github.io/341-work/week-9-hw/)
 - Katherine Cier - [Repo](https://github.com/katecier/340-work/tree/master/week-09-hw) - [Live Website](https://katecier.github.io/340-work/week-09-hw/)
-- Marc Hendrickson , [Live Website](https://marchendrickson.github.io/341-work/HW-09/index.html)
+- Marc Hendrickson [Repo](https://github.com/marchendrickson/341-work/tree/master/HW-09), [Live Website](https://marchendrickson.github.io/341-work/HW-09/index.html)
 
 
 ## Section 51 (Evans)
