@@ -65,7 +65,9 @@ _Please add your submission links here._
 - Hyein Kang [HW 09 Repo Directory](https://github.com/hyeink/341-Work2/tree/master/HW-9), [Live Website](https://hyeink.github.io/341-Work2/HW-9/)
 - Jackson Wagner [HW 09 Repo](https://github.com/jackson-wagner/340-work/tree/master/week-09-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-09-assignment/)
 - Zachary Krell [HW 09 Repo](https://github.com/ZachKrell/341-work/tree/master/Week-09-HW), [Live Website](https://zachkrell.github.io/341-work/Week-09-HW/)
+
 -China Wendell [HW 9 Repo Directory](https://github.com/misschinatown/341-work/tree/master/HW09), [Live Website] (https://misschinatown.github.io/341-work/HW09/index.html)
+
 ## Section 51 (Evans)
 
 - Olivia Coleman [HW 9 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-09), [Live Website](https://oliviacoleman.github.io/341-Work/hw-09/)
