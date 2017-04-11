@@ -62,7 +62,7 @@ _Please add your submission links here._
 - Marc Hendrickson [Repo](https://github.com/marchendrickson/341-work/tree/master/HW-09), [Live Website](https://marchendrickson.github.io/341-work/HW-09/index.html)
 - Shelby Swanson [Hw 09 Repo](https://github.com/shelbsjean/340-work/tree/master/week-09-hw), [Live Website](https://shelbsjean.github.io/340-work/week-09-hw/)
 - Laura Sugiyama [HW 09 Repo](https://github.com/laurasugi/week-9-hw),[Live Website](https://laurasugi.github.io/week-9-hw/)
--Hyein Kang [HW 09 Repo Directory](https://github.com/hyeink/341-Work2/tree/master/HW-9), [Live Website](https://hyeink.github.io/341-Work2/HW-9/)
+- Hyein Kang [HW 09 Repo Directory](https://github.com/hyeink/341-Work2/tree/master/HW-9), [Live Website](https://hyeink.github.io/341-Work2/HW-9/)
 
 ## Section 51 (Evans)
 
