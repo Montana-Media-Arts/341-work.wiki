@@ -166,4 +166,4 @@ _Please add your submission links here._
 - Olivia Gomes [HW 8 Repo Directory](https://github.com/livgomes/week-08-Hw.git), [Live Website](https://livgomes.github.io/week-08-Hw/index.html)
 - Marc Lenahan [HW 8 Repo Directory](https://github.com/MarcLenahan/341-work/tree/master/HW-8), [Live Website](https://marclenahan.github.io/341-work/HW-8/)
 - Jessie Devine [HW 8 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-08-hw), [Live Website](https://jessie-devine.github.io/341-work/week-08-hw/)
-- David Cowan [HW 8 Repo Directory](https://github.com/DaveCowan636/HomeWork-08), [Live Website](https://davecowan636.github.io/HomeWork-08/.%20)
+- David Cowan [HW 8 Repo Directory](https://github.com/DaveCowan636/HomeWork-08), [Live Website](https://davecowan636.github.io/HomeWork-08/)
