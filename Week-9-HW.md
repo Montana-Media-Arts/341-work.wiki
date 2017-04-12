@@ -61,9 +61,15 @@ _Please add your submission links here._
 - Katherine Cier - [Repo](https://github.com/katecier/340-work/tree/master/week-09-hw) - [Live Website](https://katecier.github.io/340-work/week-09-hw/)
 - Marc Hendrickson [Repo](https://github.com/marchendrickson/341-work/tree/master/HW-09), [Live Website](https://marchendrickson.github.io/341-work/HW-09/index.html)
 - Shelby Swanson [Hw 09 Repo](https://github.com/shelbsjean/340-work/tree/master/week-09-hw), [Live Website](https://shelbsjean.github.io/340-work/week-09-hw/)
+- Aspen Runkel [HW 09 Repo](https://github.com/aspen-runkel/mart341-S17/tree/master/week-09-hw), [Live Website](http://aspen-runkel.github.io/mart341-S17/week-09-hw/)
 - Laura Sugiyama [HW 09 Repo](https://github.com/laurasugi/week-9-hw),[Live Website](https://laurasugi.github.io/week-9-hw/)
 - Hyein Kang [HW 09 Repo Directory](https://github.com/hyeink/341-Work2/tree/master/HW-9), [Live Website](https://hyeink.github.io/341-Work2/HW-9/)
 - Jackson Wagner [HW 09 Repo](https://github.com/jackson-wagner/340-work/tree/master/week-09-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-09-assignment/)
+- Zachary Krell [HW 09 Repo](https://github.com/ZachKrell/341-work/tree/master/Week-09-HW), [Live Website](https://zachkrell.github.io/341-work/Week-09-HW/)
+- China Wendell [HW 9 Repo Directory](https://github.com/misschinatown/341-work/tree/master/HW09), [Live Website](https://misschinatown.github.io/341-work/HW09/index.html)
+- Karli Cotton [HW 09 Repo Directory](https://github.com/kccotton/341-work/tree/master/week-09-hw), [Live Website](https://kccotton.github.io/341-work/week-09-hw/index.html)
+
+Shanelle Parker [HW Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-09-assignment),[Live Website](file:///Users/ShanelleParker/Documents/341-Homework/week-09-assignment/index.html)
 
 ## Section 51 (Evans)
 
