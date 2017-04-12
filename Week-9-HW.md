@@ -66,7 +66,8 @@ _Please add your submission links here._
 - Jackson Wagner [HW 09 Repo](https://github.com/jackson-wagner/340-work/tree/master/week-09-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-09-assignment/)
 - Zachary Krell [HW 09 Repo](https://github.com/ZachKrell/341-work/tree/master/Week-09-HW), [Live Website](https://zachkrell.github.io/341-work/Week-09-HW/)
 - China Wendell [HW 9 Repo Directory](https://github.com/misschinatown/341-work/tree/master/HW09), [Live Website](https://misschinatown.github.io/341-work/HW09/index.html)
--Shanelle Parker [HW Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-09-assignment),[Live Website](file:///Users/ShanelleParker/Documents/341-Homework/week-09-assignment/index.html)
+
+Shanelle Parker [HW Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-09-assignment),[Live Website](file:///Users/ShanelleParker/Documents/341-Homework/week-09-assignment/index.html)
 
 ## Section 51 (Evans)
 
