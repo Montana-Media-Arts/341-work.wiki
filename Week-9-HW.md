@@ -70,6 +70,7 @@ _Please add your submission links here._
 - Karli Cotton [HW 09 Repo Directory](https://github.com/kccotton/341-work/tree/master/week-09-hw), [Live Website](https://kccotton.github.io/341-work/week-09-hw/index.html)
 - Shanelle Parker [HW Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-09-assignment),[Live Website](https://shanellerparker.github.io/341-Homework/week-09-assignment/)
 - Emily Griffin [HW Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-9),[Live Website](https://egriffin2.github.io/341-work/HW-9/index.html)
+- Sierra Shaw [HW REPO Directory] (https://github.com/MistaSierra/341-work/tree/master/week-09-hw), [Live(Ded) Website]((https://MistaSierra.github.io/341-work/week-09-hw/index.html)
 
 ## Section 51 (Evans)
 
