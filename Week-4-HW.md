@@ -92,4 +92,4 @@ _Please add your submission links here._
 - Alyssa Blank [Hw 4 Repo Directory](https://github.com/AlyssaBlank/341-work/tree/master/week-04-hw), [Live Website](https://alyssablank.github.io/341-work/week-04-hw/)
 - Cathryn Haberman [HW 4 Repo Directory](https://github.com/cathryn-haberman/341_work/tree/master/week-03-hw), [Live Website](https://cathryn-haberman.github.io/341_work/week-04-hw/index.html)
 - Dylan McClean;[Hw 4 Repo Directory](https://github.com/Dylan-McClean/341-Work/tree/master/Week-4), [Live Website](https://dylan-mcclean.github.io/341-Work/Week-4/index.html)
-- Dayna Groendyke; [HW-4 Repo Directory](https://github.com/daynagroendyke/341-work/tree/master/HW-4), [Live Website](file:///Users/daynagroendyke/Documents/341-work/HW-4/index.html)
+- Dayna Groendyke; [HW-4 Repo Directory](https://github.com/daynagroendyke/341-work/tree/master/HW-4), [Live Website](https://daynagroendyke.github.io/341-work/HW-4/index.html)
