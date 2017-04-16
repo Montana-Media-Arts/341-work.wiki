@@ -78,3 +78,4 @@ _Please add your submission links here._
 - Cathryn Haberman-Fake [HW 6 Repo Directory](https://github.com/cathryn-haberman/341_work/tree/master/week-06-hw), [Live Website](https://cathryn-haberman.github.io/341_work/week-06-hw/index.html)
 - Jessie Devine [HW 6 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-06-hw), [Live Website](https://jessie-devine.github.io/341-work/week-06-hw/)
 - Jackson Carol [HW 6 Repo Directory](https://github.com/JackCarol59/MART-341-Work/tree/master/Week-06-HW), [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-06-HW)
+-Ellen Kuehl [HW 6 Repo Directory](https://github.com/ellenkuehl/341Work/tree/master/Week-06-hw), [Live Website](https://ellenkuehl.github.io/341Work/Week-06-hw/index.html)
