@@ -82,3 +82,4 @@ _Please add your submission links here._
 - Marc Lenahan [HW 9 Repo Directory](https://github.com/MarcLenahan/341-work/tree/master/HW-9), [Live Website](https://marclenahan.github.io/341-work/HW-9/)
 - Micah Pengilly [HW 9 Repo Directory](https://github.com/mcpengilly/341-work/tree/master/week-09-hw), [Live Website](https://mcpengilly.github.io/341-work/week-09-hw/)
 - Jessie Devine [HW 9 Repo Directory](https://github.com/jessie-devine/341-work/tree/master/week-09-hw), [Live Website](https://jessie-devine.github.io/341-work/week-09-hw/)
+- Scott LaForest: [HW 9 Repo](https://github.com/scottyla19/341-work/tree/master/WK-09), [Live Website](https://scottyla19.github.io/341-work/WK-09/)
