@@ -113,4 +113,4 @@ _Please add your submission links here._
 - Jackson Carol [Week 5 Directory](https://github.com/JackCarol59/MART-341-Work/tree/master/Week-05-HW), [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-05-HW/index.html)
 - Cathryn Haberman-Fake [Week 5 Directory](https://github.com/cathryn-haberman/341_work/tree/master/week-05-hw), [Live Website](https://cathryn-haberman.github.io/341_work/week-05-hw/index.html)
 - Scott LaForest: [Week 5 Directory](https://github.com/scottyla19/341-work/tree/master/WK-05), [Live Website](https://scottyla19.github.io/341-work/WK-05/)
-- Dylan McClean: [week-5-hw Directory](https://github.com/StephenRound/341-work/tree/master/week-05-hw), [Live website](- Stephen Round: [week-5-hw Directory](https://github.com/Dylan-McClean/341-Work/tree/master/Week-5), [Live website](https://dylan-mcclean.github.io/341-Work/Week-5/index.html)
+- Dylan McClean: [week-5-hw Directory](https://github.com/Dylan-McClean/341-Work/tree/master/Week-5), [Live website](https://dylan-mcclean.github.io/341-Work/Week-5/index.html)
