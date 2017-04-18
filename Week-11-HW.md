@@ -33,7 +33,7 @@ This is to be a multi-page site. It should include;
 
 Plus, whatever other pages you deem necessary.
 
-#### What if your site about?
+#### What is your site about?
 
 The first thing you will need to do this week is determine what your site is going to be about. Some ideas of topics are;
 
