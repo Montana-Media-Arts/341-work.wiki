@@ -81,4 +81,4 @@ _Please add your submission links here._
 ## Section 51 (Evans)
 
 - Olivia Coleman [HW 10 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-10), [Live Website](https://oliviacoleman.github.io/341-Work/hw-10/)
-- Victoria Lassettre [HW 10 Repo Directory](https://github.com/VictoriaLassettre/34-work/tree/master/week-10), [Live Website](https://victorialassettre.github.io/341-work/week-10/)
+- Victoria Lassettre [HW 10 Repo Directory](https://github.com/VictoriaLassettre/341-work/tree/master/week-10), [Live Website](https://victorialassettre.github.io/341-work/week-10/)
