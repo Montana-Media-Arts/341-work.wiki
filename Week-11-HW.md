@@ -1,0 +1,62 @@
+# Parallax Site
+
+_Due: Monday, April 24th_
+
+You are to design and build a one-page website using [the basic, multi-image, parallax example studied this week](https://montana-media-arts.github.io/mart341-webDev/modules/week-11/parallax#multi-image-parallax).
+
+Additionally, this site should follow RWD principles, as such, make sure it works and looks good on a mobile device as well.
+
+## Spec
+
+This can be a simple site, you need at least 3 images, are fixed, and content scrolls over.
+
+After building your site, view it in numerous browsers (Chrome, Firefox, Safari, IE), and on multiple platforms/devices (Mac, Windows, iOS, Android). If you notice problems, go fix them.
+
+
+# Help
+
+Remember to use all of your resources to research and complete this assignment.
+
+w3schools has quite a few resources on page layout and design. You should also poke around the web for additional help, as there is a wealth of information with respect to web design on the web.
+
+
+# Final Project
+
+In addition to this regular homework assignment this week, you should take a considerable amount of time this week to start planning out your final project / final site.
+
+This is to be a multi-page site. It should include;
+
+- Homepage / Main Page
+- About
+- Contact
+- Gallery
+
+Plus, whatever other pages you deem necessary.
+
+#### What if your site about?
+
+The first thing you will need to do this week is determine what your site is going to be about. Some ideas of topics are;
+
+- a personal website
+- a personal artist website
+- a business
+- a creative story
+- an experimental art piece
+
+#### More info
+
+More info will be posted later this week on the [final project site page](https://montana-media-arts.github.io/mart341-webDev/modules/final-info/overview/).
+
+
+# SUBMISSIONS
+
+_Please add your submission links here for homework 11._
+
+
+## Section 50 (Moles)
+
+-
+
+## Section 51 (Evans)
+
+-
