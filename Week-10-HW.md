@@ -79,6 +79,7 @@ _Please add your submission links here._
 - Stephen Round - [Repo](https://github.com/StephenRound/341work/tree/master/week-10) - [Live](https://stephenround.github.io/341work/week-10/)
 - Tylissa Gordon [Repo](https://github.com/gordonty/341-work/tree/master/week-10-hw), [Website](https://gordonty.github.io/341-work/week-10-hw/)
 - Katherine Cier [Repo](https://github.com/katecier/340-work/tree/master/week-10-hw), [Website](https://katecier.github.io/340-work/week-10-hw/)
+- Laura Sugiyama [Repo](https://github.com/laurasugi/Week-10hw), [Website] (https://laurasugi.github.io/Week-10hw/)
 
 ## Section 51 (Evans)
 
