@@ -86,10 +86,11 @@ _Please add your submission links here._
 - Ashlyn Lyons [HW 10 Repo](https://github.com/ashlynlyons13/341-work/tree/master/week-10), [Live Website](https://ashlynlyons13.github.io/341-work/week-10/)
 - Marc Hendrickson [HW 10 Repo](https://github.com/marchendrickson/341-work/tree/master/HW-10),[Live Website](https://marchendrickson.github.io/341-work/HW-10/)
 - Valerie Rinder [HW 10 Repo](https://github.com/ARoomFullofBees/341-work/tree/master/HW-10),[Live Website](https://aroomfullofbees.github.io/341-work/HW-10/)
+- Sierra Shaw [HW 10 Repo Directory](https://github.com/MistaSierra/341-work/tree/master/week-10-hw), [Live Website](https://MistaSierra.github.io/341-work/week-10-hw/index.html)
+
 ## Section 51 (Evans)
 
 - Olivia Coleman [HW 10 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-10), [Live Website](https://oliviacoleman.github.io/341-Work/hw-10/)
 - Victoria Lassettre [HW 10 Repo Directory](https://github.com/VictoriaLassettre/341-work/tree/master/week-10), [Live Website](https://victorialassettre.github.io/341-work/week-10/)
 - Scott LaForest [HW 10 Repo Directory](https://github.com/scottyla19/341-work/tree/master/WK-10), [Live Website](https://scottyla19.github.io/341-work/WK-10/)
 - Jacob Williams [HW 10 Repo Directory](https://github.com/JakeTheFlare/341-work/tree/master/HW-10), [Live Website](https://jaketheflare.github.io/341-work/HW-10/index.html)
-- Sierra Shaw [HW 10 Repo Dir.](https://github.com/MistaSierra/341-work/tree/master/week-10-hw), [Live Website](https://MistaSierra.github.io/341-work/week-10-hw/index.html)
