@@ -168,3 +168,4 @@ _Please add your submission links here._
 - Marc Lenahan [HW 8 Repo Directory](https://github.com/MarcLenahan/341-work/tree/master/HW-8), [Live Website](https://marclenahan.github.io/341-work/HW-8/)
 - Jessie Devine [HW 8 Repo Directory](https://github.com/Jessie-Devine/341-work/tree/master/week-08-hw), [Live Website](https://jessie-devine.github.io/341-work/week-08-hw/)
 - David Cowan [HW 8 Repo Directory](https://github.com/DaveCowan636/HomeWork-08), [Live Website](https://davecowan636.github.io/HomeWork-08/)
+- Scott LaForest [HW 8 Repo Directory](https://github.com/scottyla19/341-work/tree/master/WK-08), [Live Website](https://scottyla19.github.io/341-work/WK-08/)
