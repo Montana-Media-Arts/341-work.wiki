@@ -88,6 +88,8 @@ _Please add your submission links here._
 - Valerie Rinder [HW 10 Repo](https://github.com/ARoomFullofBees/341-work/tree/master/HW-10),[Live Website](https://aroomfullofbees.github.io/341-work/HW-10/)
 - Sierra Shaw [HW 10 Repo Directory](https://github.com/MistaSierra/341-work/tree/master/week-10-hw), [Live Website](https://MistaSierra.github.io/341-work/week-10-hw/index.html)
 
+Shanelle Parker [HW 10 Repo Directory(https://github.com/shanellerparker/341-Homework/tree/master/week-10-assignment), [Live Website](https://shanellerparker.github.io/341-Homework/week-10-assignment/)
+
 ## Section 51 (Evans)
 
 - Olivia Coleman [HW 10 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-10), [Live Website](https://oliviacoleman.github.io/341-Work/hw-10/)
