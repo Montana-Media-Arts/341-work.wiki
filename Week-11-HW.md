@@ -55,7 +55,7 @@ _Please add your submission links here for homework 11._
 
 ## Section 50 (Moles)
 
--
+-Marc Hendrickson [HW 11 Repo Directory](https://github.com/marchendrickson/341-work/tree/master/HW-11), [Live Website](https://marchendrickson.github.io/341-work/HW-11/)
 
 ## Section 51 (Evans)
 
