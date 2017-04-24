@@ -61,6 +61,7 @@ _Please add your submission links here for homework 11._
 - Karli Cotton [Week 11 Repo](https://github.com/kccotton/341-work/tree/master/week-11-hw), [Live Website](https://kccotton.github.io/341-work/week-11-hw/)
 - Katherine Cier [Repo](https://github.com/katecier/340-work/tree/master/week-11-hw), [Website](https://katecier.github.io/340-work/week-11-hw/)
 - China Wendell [Repo](https://github.com/misschinatown/341-work/tree/master/HW11), [Website](https://github.com/misschinatown/341-work/tree/master/HW11)
+- Valerie Rinder [Repo](https://github.com/ARoomFullofBees/341-work/tree/master/HW-11), [Website](https://aroomfullofbees.github.io/341-work/HW-11/)
 
 ## Section 51 (Evans)
 
