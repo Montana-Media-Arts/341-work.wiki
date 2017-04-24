@@ -90,6 +90,7 @@ _Please add your submission links here._
 -Shanelle Parker [HW 10 Repo Directory](https://github.com/shanellerparker/341-Homework/tree/master/week-10-assignment), [Live Website](https://shanellerparker.github.io/341-Homework/week-10-assignment/)
 - Emily Griffin [HW 10 Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-10), [Live Website](https://egriffin2.github.io/341-work/HW-10/index.html)
 - Karli Cotton [HW 10 Repo](https://github.com/kccotton/341-work/tree/master/week-10-hw), [Live Website](https://kccotton.github.io/341-work/week-10-hw/)
+- Jackson Wagner [HW 10 Repo](https://github.com/jackson-wagner/340-work/tree/master/week-10-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-10-assignment/)
 
 ## Section 51 (Evans)
 
