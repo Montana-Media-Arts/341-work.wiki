@@ -60,6 +60,7 @@ _Please add your submission links here for homework 11._
 - Tylissa Gordon [Week-11-hw Repo](https://github.com/gordonty/341-work/tree/master/week-11-hw), [Live Site](https://gordonty.github.io/341-work/week-11-hw/)
 - Karli Cotton [Week 11 Repo](https://github.com/kccotton/341-work/tree/master/week-11-hw), [Live Website](https://kccotton.github.io/341-work/week-11-hw/)
 - Katherine Cier [Repo](https://github.com/katecier/340-work/tree/master/week-11-hw), [Website](https://katecier.github.io/340-work/week-11-hw/)
+- China Wendell [Repo](https://github.com/misschinatown/341-work/tree/master/HW11), [Website](https://github.com/misschinatown/341-work/tree/master/HW11)
 
 ## Section 51 (Evans)
 
