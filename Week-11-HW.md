@@ -65,6 +65,7 @@ _Please add your submission links here for homework 11._
 - Sierra Shaw [Repo](https://github.com/MistaSierra/341-work/tree/master/week-11-hw), [Live Website](https://MistaSierra.github.io/341-work/week-11-hw/)
 - Laura Sugiyama [Repo](https://github.com/laurasugi/Week11-hw/tree/master), [Live Website](https://laurasugi.github.io/Week11-hw/)
 - Hyein Kang [Repo](https://github.com/hyeink/341-Work2/tree/master/HW-11), [Live Website](https://hyeink.github.io/341-Work2/HW-11/)
+- Zachary Krell [Repo](https://github.com/ZachKrell/341-work/tree/master/Week-11-HW), [Live Website](https://zachkrell.github.io/341-work/Week-11-HW/)
 
 ## Section 51 (Evans)
 
