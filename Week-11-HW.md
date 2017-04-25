@@ -63,6 +63,7 @@ _Please add your submission links here for homework 11._
 - China Wendell [Repo](https://github.com/misschinatown/341-work/tree/master/HW11), [Website](https://github.com/misschinatown/341-work/tree/master/HW11)
 - Valerie Rinder [Repo](https://github.com/ARoomFullofBees/341-work/tree/master/HW-11), [Website](https://aroomfullofbees.github.io/341-work/HW-11/)
 - Sierra Shaw [Repo](https://github.com/MistaSierra/341-work/tree/master/week-11-hw), [Live Website](https://MistaSierra.github.io/341-work/week-11-hw/)
+- Laura Sugiyama [Repo](https://github.com/laurasugi/Week11-hw/tree/master), [Live Website](https://laurasugi.github.io/Week11-hw/)
 
 ## Section 51 (Evans)
 
