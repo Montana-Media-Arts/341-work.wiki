@@ -67,6 +67,7 @@ _Please add your submission links here for homework 11._
 - Hyein Kang [Repo](https://github.com/hyeink/341-Work2/tree/master/HW-11), [Live Website](https://hyeink.github.io/341-Work2/HW-11/)
 - Zachary Krell [Repo](https://github.com/ZachKrell/341-work/tree/master/Week-11-HW), [Live Website](https://zachkrell.github.io/341-work/Week-11-HW/)
 - Shelby Swanson [Repo](https://github.com/shelbsjean/340-work/tree/master/week-11-hw), [live website](https://shelbsjean.github.io/340-work/week-11-hw/)
+- Emily Griffin [Repo](https://github.com/egriffin2/341-work/tree/master/HW-11), [live website](https://egriffin2.github.io/341-work/HW-11/index.html)
 
 ## Section 51 (Evans)
 
