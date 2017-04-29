@@ -51,7 +51,7 @@ Below is a possible schedule you could (and should) use to stay on tack with you
 
 <img align="left" src="https://raw.githubusercontent.com/JustineEvansUM/341-misc/master/images/GitHub/341_FinalProject_Ideation.png" height="64px" width="64px" alt="Ideation Stage Icon" title="Think of something...">
 
-### 1. Ideation (Concept & Planning)
+### <a name="ideation">1. Ideation (Concept & Planning)</a>
 _You should have this done by Wednesday, May 3rd_
 
 - Add a separate "341-final" repo.
@@ -65,7 +65,7 @@ _You should have this done by Wednesday, May 3rd_
 
 <img align="left" src="https://raw.githubusercontent.com/JustineEvansUM/341-misc/master/images/GitHub/341_FinalProject_Wireframe.png" height="64px" width="64px" alt="Planning Stage Icon" title="Start laying that something out...">
 
-### Wireframe & Design
+### <a name="wireframe">2. Wireframe & Design</a>
 _You should have this done by Monday, May 8th_
 
 - Upload 3 (small, medium, large) lo-fi or high-fi wireframes to GitHub. 
@@ -76,7 +76,7 @@ _You should have this done by Monday, May 8th_
 
 <img align="left" src="https://raw.githubusercontent.com/JustineEvansUM/341-misc/master/images/GitHub/341_FinalProject_Build.png" height="64px" width="64px" alt="Build Stage Icon" title="Build that something!">
 
-### Build
+### 3. Build
 _Your build should be finished by Thursday night, May 11th_
 
 - Conclude creating your HTML content (text, blocks, semantics).
@@ -88,7 +88,7 @@ _Your build should be finished by Thursday night, May 11th_
 
 <img align="left" src="https://raw.githubusercontent.com/JustineEvansUM/341-misc/master/images/GitHub/341_FinalProject_Deploy.png" height="64px" width="64px" alt="Deployment Stage Icon" title="Ready for launch!">
 
-### Deploy
+### 4. Deploy
 _Your final project is due Friday, May 12th @ 12:00 Noon_
 
 - Before 12:00 Friday afternoon, you should have poslished your site and checked your code for errors!
