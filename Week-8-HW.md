@@ -171,4 +171,4 @@ _Please add your submission links here._
 - Scott LaForest [HW 8 Repo Directory](https://github.com/scottyla19/341-work/tree/master/WK-08), [Live Website](https://scottyla19.github.io/341-work/WK-08/)
 - Cathryn Haberman-Fake [HW 8 Repo Directory](https://github.com/cathryn-haberman/341_work/tree/master/week-08-hw), [Live Website](https://cathryn-haberman.github.io/341_work/week-08-hw/index.html)
 - Jackson Carol [HW 8 Repo Directory](https://github.com/JackCarol59/MART-341-Work/tree/master/Week-08-HW), [Live Website](https://jackcarol59.github.io/MART-341-Work/Week-08-HW/index.html)
-- Ellen Kuehl [Hw 8 Repo Directory] (https://github.com/ellenkuehl/341Work/tree/master/Week-07-hw), [Live Website] (https://ellenkuehl.github.io/341Work/Week-07-hw/index.html)
+- Ellen Kuehl [Hw 8 Repo Directory](https://github.com/ellenkuehl/341Work/tree/master/Week-07-hw), [Live Website](https://ellenkuehl.github.io/341Work/Week-07-hw/index.html)
