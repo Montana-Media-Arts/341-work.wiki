@@ -16,7 +16,30 @@ Use the [final project page](https://montana-media-arts.github.io/mart341-webDev
 
 ### What is your site about?
 
+Your final site can be about anything, but you should pick a subject matter complex enough to utilize all of the required pages and content (see next section). Some ideas are:
+- a personal website: portfolio, fan site, passion/interest, or otherwise
+- a business, tourism, or other professional practice
+- a literature showcase, such as an academic study, creative story, or research page
+
 ### What should be included?
+
+For your final project, requirements include:
+- Separate directory (and therefore a new published GitHub page). This should be outside of your "341-work" directory, and named something like "341-final."
+- Readme & documentation. **Very important!** Your readme.md for this project should document your:
+   - Ideas
+   - Process of development
+   - Images of your hand-drawn and/or digital matierals (wireframes, code editor, etc)
+- Use of multiple pages, including _at the very least:_
+  1. Homepage
+  2. About
+  3. Contact
+  4. Gallery
+- Use of _-you guessed it!-_ web design. You should consider some of the things we've done this semester to spruce up your site. Some examples are:
+  - Links, Images, Tables, Forms
+  - Iframes, Media
+  - Typography
+  - Boxes, Borders, Menus
+  - Layout, RWD, Parallax Design
 
 ## Possible Schedule (Stages of Development)
 
@@ -24,6 +47,8 @@ Use the [final project page](https://montana-media-arts.github.io/mart341-webDev
 
 ### Ideation (Concept & Planning)
 _You should have this done by Wednesday, May 3rd_
+
+- Proper directory structure, utilizing folders to organize stylesheets and media.
 
 <img align="left" src="https://raw.githubusercontent.com/JustineEvansUM/341-misc/master/images/GitHub/341_FinalProject_Wireframe.png" height="64px" width="64px" alt="Planning Stage Icon" title="Start laying that something out...">
 
@@ -39,3 +64,13 @@ _Your build should be finished by Thursday night, May 11th_
 
 ### Deploy
 _Your final project is due Friday, May 12th @ 12:00 Noon_
+
+***
+
+## Section 50 (Moles)
+
+- Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
+
+## Section 51 (Evans)
+
+- Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
