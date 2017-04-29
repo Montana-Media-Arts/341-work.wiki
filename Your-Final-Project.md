@@ -1,6 +1,6 @@
 # Final Project
 
-_Due: Friday, May 12th @ 12:00 NOON_
+➡ **_Due: Friday, May 12th @ 12:00 NOON_**
 
 The final project for this course is a self-designed, multi-page website. This website should utilize the techniques, design strategies, and process discussed in class throughout the semester. You will be graded on;
 - content
@@ -54,12 +54,12 @@ Below is a possible schedule you could (and should) use to stay on tack with you
 ### 1. Ideation (Concept & Planning)
 _You should have this done by Wednesday, May 3rd_
 
-- Added a separate "341-final" repo.
-- Published this repo as a live site. [See this page](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/GoingLive/) for a refresher on how to do this.
-- Proper directory structure, utilizing folders to organize stylesheets and media.
-- Created and pushed your site's pages to GitHub. These could be empty/blank, or contain some notes about the page's eventual contents.
-- Began your readme. It should contain your initial idea(s) about what you're interested in making.
-- Linked your repo and page below for your instructor to access.
+- Add a separate "341-final" repo.
+- Publish this repo as a live site. [See this page](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/GoingLive/) for a refresher on how to do this.
+- Have proper directory structure, utilizing folders to organize stylesheets and media.
+- Create and push your site's pages to GitHub. These could be empty/blank, or contain some notes about the page's eventual contents.
+- Begin your readme. It should contain your initial idea(s) about what you're interested in making.
+- Link your repo and page below for your instructor to access.
 
 ***
 
@@ -68,9 +68,9 @@ _You should have this done by Wednesday, May 3rd_
 ### Wireframe & Design
 _You should have this done by Monday, May 8th_
 
-- Uploaded 3 (small, medium, large) lo-fi or high-fi wireframes to GitHub. 
-- Began styling your pages. Think about your color palette and layout, and any backgrounds, fonts, or imagery you want to use, and where.
-- Continued your readme. It should now include embeds of your wireframes and any code you've started, as well as any further notes on your ideation.
+- Upload 3 (small, medium, large) lo-fi or high-fi wireframes to GitHub. 
+- Begin styling your pages. Think about your color palette and layout, and any backgrounds, fonts, or imagery you want to use, and where.
+- Continue your readme. It should now include embeds of your wireframes and any code you've started, as well as any further notes on your ideation.
 
 ***
 
@@ -79,7 +79,10 @@ _You should have this done by Monday, May 8th_
 ### Build
 _Your build should be finished by Thursday night, May 11th_
 
-- 
+- Conclude creating your HTML content (text, blocks, semantics).
+- Begin and complete the heavy styling, such as any menus, galleries, iframes, hovers, etc.
+- Check for consistencies across your pages, like font usage, hyperlinks, colors, or interactive elements.
+- Send your site to friends to help test it in multiple browsers and devices.
 
 ***
 
@@ -88,7 +91,7 @@ _Your build should be finished by Thursday night, May 11th_
 ### Deploy
 _Your final project is due Friday, May 12th @ 12:00 Noon_
 
-- Before 
+- Before 12:00 Friday afternoon, you should have poslished your site and checked your code for errors!
 ***
 
 <br>
