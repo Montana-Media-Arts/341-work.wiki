@@ -57,8 +57,8 @@ _You should have this done by Wednesday, May 3rd_
 - Add a separate "341-final" repo.
 - Publish this repo as a live site. [See this page](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/GoingLive/) for a refresher on how to do this.
 - Have proper directory structure, utilizing folders to organize stylesheets and media.
-- Create and push your site's pages to GitHub. These could be empty/blank, or contain some notes about the page's eventual contents.
-- Begin your readme. It should contain your initial idea(s) about what you're interested in making.
+- Create and include a site map of some kind, whether it's a digital image, photograph of your notebook, or typed set of nested list.
+- Begin your readme. It should contain your initial idea(s) about what you're interested in making, and an embed of your site map.
 - Link your repo and page below for your instructor to access.
 
 ***
@@ -83,6 +83,7 @@ _Your build should be finished by Thursday night, May 11th_
 - Begin and complete the heavy styling, such as any menus, galleries, iframes, hovers, etc.
 - Check for consistencies across your pages, like font usage, hyperlinks, colors, or interactive elements.
 - Send your site to friends to help test it in multiple browsers and devices.
+- Finish your readme, which should now included your ideas, site map, wireframes, code screenshots, and a summary of your creation process (problems, successes, changes, sources, etc).
 
 ***
 
