@@ -28,7 +28,7 @@ For your final project, requirements include:
 - Readme & documentation. **Very important!** Your readme.md for this project should document your:
    - Ideas
    - Process of development
-   - Images of your hand-drawn and/or digital matierals (wireframes, code editor, etc)
+   - Images of your hand-drawn and/or digital materials (wireframes, code editor, etc)
 - Use of multiple pages, including _at the very least:_
   1. Homepage
   2. About
@@ -91,7 +91,7 @@ _Your build should be finished by Thursday night, May 11th_
 ### <a name="deploy">4. Deploy</a>
 _Your final project is due Friday, May 12th @ 12:00 Noon_
 
-- Before 12:00 Friday afternoon, you should have poslished your site and checked your code for errors!
+- Before 12:00 Friday afternoon, you should have polished your site and checked your code for errors!
 ***
 
 <br>
