@@ -86,4 +86,4 @@ _Please add your submission links here._
 - Marcus Milyko [HW 9 Repo](https://github.com/akasharose/MART341_WebDev/tree/master/week_09_homework), [Live Website](https://akasharose.github.io/MART341_WebDev/week_09_homework/index.html)
 - David Cowan [HW 9 Repo](https://github.com/DaveCowan636/Homework-Week-09), [Live Website](https://davecowan636.github.io/Homework-Week-09/)
 - Olivia Gomes [HW 9 Repo](https://github.com/livgomes/week-09-hw.git), [Live Website](https://livgomes.github.io/week-09-hw/index.html)
-- Ellen Kuehl [HW 9 Repo](https://github.com/ellenkuehl/341Work/tree/master/Week-09-hw), [Live Website](https://ellenkuehl.github.io/341Work/Week-09-hw/index.html#)
+- Ellen Kuehl [HW 9 Repo](https://github.com/ellenkuehl/341Work/tree/master/Week-09-hw), [Live Website](https://ellenkuehl.github.io/341Work/Week-09-hw/index.html)
