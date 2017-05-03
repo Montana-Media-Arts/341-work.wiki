@@ -52,7 +52,7 @@ Below is a possible schedule you could (and should) use to stay on track with yo
 <img align="left" src="https://raw.githubusercontent.com/JustineEvansUM/341-misc/master/images/GitHub/341_FinalProject_Ideation.png" height="64px" width="64px" alt="Ideation Stage Icon" title="Think of something...">
 
 ### <a name="ideation">1. Ideation (Concept & Planning)</a>
-_You should have this done by Wednesday, May 3rd_
+_You should have this done by Thursday, May 4th_
 
 - Add a separate "341-final" repo.
 - Publish this repo as a live site. [See this page](https://montana-media-arts.github.io/mart341-webDev/modules/week-3/GoingLive/) for a refresher on how to do this.
