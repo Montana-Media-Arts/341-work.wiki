@@ -45,7 +45,7 @@ For your final project, requirements include:
 
 ## Possible Schedule (Stages of Development)
 
-Below is a possible schedule you could (and should) use to stay on tack with your project.
+Below is a possible schedule you could (and should) use to stay on track with your project.
 
 ***
 
@@ -100,6 +100,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 ## Section 50 (Moles)
 
 - Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
+- Stephen Round [Final Repo Directory](https://github.com/StephenRound/341-final), [Live Website](https://stephenround.github.io/341-final/)
 
 ## Section 51 (Evans)
 
