@@ -69,6 +69,7 @@ _Please add your submission links here for homework 11._
 - Shelby Swanson [Repo](https://github.com/shelbsjean/340-work/tree/master/week-11-hw), [live website](https://shelbsjean.github.io/340-work/week-11-hw/)
 - Emily Griffin [Repo](https://github.com/egriffin2/341-work/tree/master/HW-11), [live website](https://egriffin2.github.io/341-work/HW-11/index.html)
 - Aspen Runkel [Repo](https://github.com/aspen-runkel/mart341-S17/tree/master/week-11-hw), [Live Website](https://aspen-runkel.github.io/mart341-S17/week-11-hw/index.html)
+- Jackson Wagner [Repo](https://github.com/jackson-wagner/340-work/tree/master/week-11-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-11-assignment/)
 
 ## Section 51 (Evans)
 
