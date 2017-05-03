@@ -72,7 +72,7 @@ _Please add your submission links here._
 - Emily Griffin [HW Repo Directory](https://github.com/egriffin2/341-work/tree/master/HW-9),[Live Website](https://egriffin2.github.io/341-work/HW-9/index.html)
 - Sierra Shaw [HW REPO Directory](https://github.com/MistaSierra/341-work/tree/master/week-09-hw), [Live(Ded) Website](https://MistaSierra.github.io/341-work/week-09-hw/index.html)
 - Valerie Rinder [HW REPO Directory](https://github.com/ARoomFullofBees/341-work/tree/master/HW-09), [Live Website](https://aroomfullofbees.github.io/341-work/HW-09/)
--Mason Birgenheier [HW Repo Directory](https://github.com/mason-birgenheier/341-Work/tree/master/Week%209),[Live Website] (
+-Mason Birgenheier [HW Repo Directory](https://github.com/mason-birgenheier/341-Work/tree/master/Week%209),[Live Website] (https://mason-birgenheier.github.io/341-Work/Week%209/)
 
 ## Section 51 (Evans)
 
