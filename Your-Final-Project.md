@@ -111,3 +111,4 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Jackson Carol [Final Repo Directory](https://github.com/JackCarol59/MART-341-Final), [Live Website]
 - Marcus Milyko [Final Repo Directory](https://github.com/akasharose/MART341_finalproject), [Live Website](https://akasharose.github.io/MART341_finalproject/)
 - Olivia Coleman [Final Repo Directory](https://github.com/OliviaColeman/341-Final), [Live Website](https://oliviacoleman.github.io/341-Final/)
+- Victoria Lassettre [Final Repo Directory](https://github.com/VictoriaLassettre/341-final), [Live Website](https://victorialassettre.github.io/341-final/)
