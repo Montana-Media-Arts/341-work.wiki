@@ -116,4 +116,4 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Haley Tatalovich [Final Repo Directory](https://github.com/HaleyTat/341-work/tree/master/341-final), [Live Website](https://haleytat.github.io/341-work/341-final/index.html)
 - Cathryn Haberman-Fake [Final Repo Directory](https://github.com/cathryn-haberman/341-final), [Live Website](https://cathryn-haberman.github.io/341-final/index.html)
 - Marc Lenahan [Final Repo Directory](https://github.com/MarcLenahan/341-final), [Live Website](https://marclenahan.github.io/341-final/index.html)
--Ellen Kuehl [Final Repo Directory](https://github.com/ellenkuehl/341-Final/tree/master/Final!), [Live Website](https://ellenkuehl.github.io/341-Final/Final!/index.html)
+- Ellen Kuehl [Final Repo Directory](https://github.com/ellenkuehl/341-Final/tree/master/Final!), [Live Website](https://ellenkuehl.github.io/341-Final/Final!/index.html)
