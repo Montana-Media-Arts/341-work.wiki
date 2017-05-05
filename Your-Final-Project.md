@@ -102,6 +102,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
 - Stephen Round [Final Repo Directory](https://github.com/StephenRound/341-final), [Live Website](https://stephenround.github.io/341-final/)
 - Zachary Krell [Final Repo Directory](https://github.com/ZachKrell/341-final), [Live Website](https://zachkrell.github.io/341-final/)
+- Sierra Shaw [Final Repo Directory](https://github.com/MistaSierra/341-Final), [Live Website](https://mistasierra.github.io/341-Final/)
 
 ## Section 51 (Evans)
 
