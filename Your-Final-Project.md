@@ -122,3 +122,4 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Ellen Kuehl [Final Repo Directory](https://github.com/ellenkuehl/341-Final/tree/master/Final!), [Live Website](https://ellenkuehl.github.io/341-Final/Final!/index.html)
 - Olivia Gomes [Final Repo Directory](https://github.com/livgomes/341-Final.git), [Live Website](https://livgomes.github.io/341-Final/index.html)
 - Scott LaForest [Final Repo Directory](https://github.com/scottyla19/341-final), [Live Website](https://scottyla19.github.io/341-final/)
+- David Cowan [Final Repo Directory](https://github.com/DaveCowan636/341-Final), [Live Website](https://davecowan636.github.io/341-Final/)
