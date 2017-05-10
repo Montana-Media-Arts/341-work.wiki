@@ -100,7 +100,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 ## Section 50 (Moles)
 
 - Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
-- Stephen Round [Final Repo Directory](https://github.com/StephenRound/341-final), [Live Website](https://stephenround.github.io/341-final/)
+- Stephen Round [Final Repo Directory](https://github.com/StephenRound/341work/tree/master/final), [Live Website](https://stephenround.github.io/341work/final)
 - Zachary Krell [Final Repo Directory](https://github.com/ZachKrell/341-final), [Live Website](https://zachkrell.github.io/341-final/)
 - Sierra Shaw [Final Repo Directory](https://github.com/MistaSierra/341-Final), [Live Website](https://mistasierra.github.io/341-Final/index.html)
 - Hyein Kang [Final Repo Directory](https://github.com/hyeink/341-Final1/tree/master/Final), [Live Website](https://hyeink.github.io/341-Final1/Final/)
