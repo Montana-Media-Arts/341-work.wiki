@@ -105,7 +105,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Sierra Shaw [Final Repo Directory](https://github.com/MistaSierra/341-Final), [Live Website](https://mistasierra.github.io/341-Final/index.html)
 - Hyein Kang [Final Repo Directory](https://github.com/hyeink/341-Final1/tree/master/Final), [Live Website](https://hyeink.github.io/341-Final1/Final/)
 - Marc Hendrickson [Live Website](https://marchendrickson.github.io/Final/home.html)
-
+- Valerie Rinder [Final Repo Directory](https://github.com/ARoomFullofBees/341-final), [Live Website](https://aroomfullofbees.github.io/341-final/index.html)
 ## Section 51 (Evans)
 
 - Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
