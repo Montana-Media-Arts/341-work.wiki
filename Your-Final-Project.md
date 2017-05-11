@@ -107,7 +107,6 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Marc Hendrickson [Live Website](https://marchendrickson.github.io/Final/home.html)
 - Valerie Rinder [Final Repo Directory](https://github.com/ARoomFullofBees/341-final), [Live Website](https://aroomfullofbees.github.io/341-final/index.html)
 - Aspen Runkel [Final Repo](https://github.com/aspen-runkel/mart341-final), [Live Website](https://aspen-runkel.github.io/mart341-S17/week-12-finalproject/index.html)
-https://aspen-runkel.github.io/mart341-final/index.html
 
 ## Section 51 (Evans)
 
