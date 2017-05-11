@@ -114,7 +114,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Jackson Carol [Final Repo Directory](https://github.com/JackCarol59/MART-341-Final), [Live Website](https://jackcarol59.github.io/MART-341-Final/)
 - Marcus Milyko [Final Repo Directory](https://github.com/akasharose/MART341_finalproject), [Live Website](https://akasharose.github.io/MART341_finalproject/)
 - Olivia Coleman [Final Repo Directory](https://github.com/OliviaColeman/341-Final), [Live Website](https://oliviacoleman.github.io/341-Final/)
-- Victoria Lassettre [Final Repo Directory](https://github.com/VictoriaLassettre/341-final), [Live Website](https://victorialassettre.github.io/341-final/)
+- Victoria Lassettre [Final Repo Directory](https://github.com/VictoriaLassettre/341-final), [Live Website](https://victorialassettre.github.io/341-final/index.html)
 - Alyssa Blank [Final Repo Directory](https://github.com/AlyssaBlank/341-work/tree/master/My%20Final%20Project), [Live Website](https://alyssablank.github.io/341-work/My%20Final%20Project/)
 - Haley Tatalovich [Final Repo Directory](https://github.com/HaleyTat/341-work/tree/master/341-final), [Live Website](https://haleytat.github.io/341-work/341-final/index.html)
 - Cathryn Haberman-Fake [Final Repo Directory](https://github.com/cathryn-haberman/341-final), [Live Website](https://cathryn-haberman.github.io/341-final/index.html)
