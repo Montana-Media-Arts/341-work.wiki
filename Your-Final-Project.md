@@ -113,7 +113,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Katherine Cier [Final Repo Directory](https://github.com/katecier/websitefinal), [Live Website](https://katecier.github.io/websitefinal/)
 - Karli Cotton [Final Repo Directory](https://github.com/kccotton/341-final), [Live Website](https://kccotton.github.io/341-final/)
 - Jackson Wagner [Final Repo Directory](https://github.com/jackson-wagner/final-site-wagner/tree/master/Final), [Live Website](https://jackson-wagner.github.io/final-site-wagner/Final/)
-- Ashlyn Lyons Final Repo Directory](https://github.com/ashlynlyons13/341-final), [live website](https://ashlynlyons13.github.io/341-final/)
+- Ashlyn Lyons [Final Repo Directory](https://github.com/ashlynlyons13/341-final), [live website](https://ashlynlyons13.github.io/341-final/)
 ## Section 51 (Evans)
 
 - Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
