@@ -132,3 +132,4 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - David Cowan [Final Repo Directory](https://github.com/DaveCowan636/341-Final), [Live Website](https://davecowan636.github.io/341-Final/)
 - Micah Pengilly [Final Repo Directory](https://github.com/mcpengilly/341-Final), [Live Website](https://mcpengilly.github.io/341-Final/)
 - Cody Decker [Final Repo Directory](https://github.com/CRDecker96/WebDev341/tree/master/341-Final), [Live Website](https://crdecker96.github.io/WebDev341/341-Final/home.html)
+- Dylan McClean [Final Repo Directory]( https://github.com/Dylan-McClean/341-Final-Project), [Live Website](https://dylan-mcclean.github.io/341-Final-Project/index.html)
