@@ -92,7 +92,7 @@ _Please add your submission links here._
 - Karli Cotton [HW 10 Repo](https://github.com/kccotton/341-work/tree/master/week-10-hw), [Live Website](https://kccotton.github.io/341-work/week-10-hw/)
 - Jackson Wagner [HW 10 Repo](https://github.com/jackson-wagner/340-work/tree/master/week-10-assignment), [Live Website](https://jackson-wagner.github.io/340-work/week-10-assignment/)
 - Aspen Runkel [HW 10 Repo](https://github.com/aspen-runkel/mart341-S17/tree/master/week-10-hw), [Live Website](https://aspen-runkel.github.io/mart341-S17/week-10-hw/)
--Mason Birgenheier [HW 10 Repo] (https://github.com/mason-birgenheier/341_Work2/tree/master/Week%2010), [Live Website] (https://github.com/mason-birgenheier/341_Work2/blob/master/Week%2010/)
+-Mason Birgenheier [HW 10 Repo](https://github.com/mason-birgenheier/341_Work2/tree/master/Week%2010), [Live Website] (https://mason-birgenheier.github.io/341_Work2/)
 ## Section 51 (Evans)
 
 - Olivia Coleman [HW 10 Repo Directory](https://github.com/OliviaColeman/341-Work/tree/master/hw-10), [Live Website](https://oliviacoleman.github.io/341-Work/hw-10/)
