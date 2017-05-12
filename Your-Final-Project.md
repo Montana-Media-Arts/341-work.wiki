@@ -111,6 +111,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Tylissa Gordon [Final Repo](https://github.com/gordonty/341-final), [Live website](https://gordonty.github.io/341-final/home.html)
 - Shelby Swanson [Final Repo Directory](https://github.com/shelbsjean/Final-Website), [Live Website](https://shelbsjean.github.io/Final-Website/index.html)
 - Katherine Cier [Final Repo Directory](https://github.com/katecier/websitefinal), [Live Website](https://katecier.github.io/websitefinal/)
+- Karli Cotton [Final Repo Directory](https://github.com/kccotton/341-final), [Live Website](https://kccotton.github.io/341-final/)
 
 ## Section 51 (Evans)
 
