@@ -123,7 +123,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Alyssa Blank [Final Repo Directory](https://github.com/AlyssaBlank/341-work/tree/master/My%20Final%20Project), [Live Website](https://alyssablank.github.io/341-work/My%20Final%20Project/)
 - Haley Tatalovich [Final Repo Directory](https://github.com/HaleyTat/341-work/tree/master/341-final), [Live Website](https://haleytat.github.io/341-work/341-final/index.html)
 - Cathryn Haberman-Fake [Final Repo Directory](https://github.com/cathryn-haberman/341-final), [Live Website](https://cathryn-haberman.github.io/341-final/index.html)
-- Marc Lenahan [Final Repo Directory](https://github.com/MarcLenahan/341-final), [Live Website](https://marclenahan.github.io/341-final/Check-in_2/index.html)
+- Marc Lenahan [Final Repo Directory](https://github.com/MarcLenahan/341-final/tree/master/Check-in_2), [Live Website](https://marclenahan.github.io/341-final/Check-in_2/index.html)
 - Ellen Kuehl [Final Repo Directory](https://github.com/ellenkuehl/341-Final/tree/master/Final!), [Live Website](https://ellenkuehl.github.io/341-Final/Final!/index.html)
 - Olivia Gomes [Final Repo Directory](https://github.com/livgomes/341-Final.git), [Live Website](https://livgomes.github.io/341-Final/index.html)
 - Scott LaForest [Final Repo Directory](https://github.com/scottyla19/341-final), [Live Website](https://scottyla19.github.io/341-final/)
