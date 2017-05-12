@@ -109,6 +109,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Aspen Runkel [Final Repo](https://github.com/aspen-runkel/mart341-final), [Live Website](https://aspen-runkel.github.io/mart341-final/index.html)
 - Laura Sugiyama [Final Repo Directory](https://github.com/laurasugi/341-final), [Live website](https://laurasugi.github.io/341-final/)
 - Tylissa Gordon [Final Repo](https://github.com/gordonty/341-final), [Live website](https://gordonty.github.io/341-final/home.html)
+- Shelby Swanson [Final Repo Directory](https://github.com/shelbsjean/Final-Website), [Live Website](https://shelbsjean.github.io/Final-Website/index.html)
 
 ## Section 51 (Evans)
 
