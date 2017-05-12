@@ -104,7 +104,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Zachary Krell [Final Repo Directory](https://github.com/ZachKrell/341-final), [Live Website](https://zachkrell.github.io/341-final/)
 - Sierra Shaw [Final Repo Directory](https://github.com/MistaSierra/341-Final), [Live Website](https://mistasierra.github.io/341-Final/index.html)
 - Hyein Kang [Final Repo Directory](https://github.com/hyeink/341-Final1/tree/master/Final), [Live Website](https://hyeink.github.io/341-Final1/Final/)
-- Marc Hendrickson [Live Website](https://marchendrickson.github.io/Final/home.html)
+- Marc Hendrickson [ReadMe](https://github.com/marchendrickson/Final/blob/master/readme2.md), [Live Website](https://marchendrickson.github.io/Final/home.html)
 - Valerie Rinder [Final Repo Directory](https://github.com/ARoomFullofBees/341-final), [Live Website](https://aroomfullofbees.github.io/341-final/index.html)
 - Aspen Runkel [Final Repo](https://github.com/aspen-runkel/mart341-final), [Live Website](https://aspen-runkel.github.io/mart341-final/)
 - Laura Sugiyama [Final Repo Directory](https://github.com/laurasugi/341-final), [Live website](https://laurasugi.github.io/341-final/)
