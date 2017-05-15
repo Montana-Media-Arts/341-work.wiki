@@ -115,7 +115,7 @@ _Your final project is due Friday, May 12th @ 12:00 Noon_
 - Jackson Wagner [Final Repo Directory](https://github.com/jackson-wagner/final-site-wagner/tree/master/Final), [Live Website](https://jackson-wagner.github.io/final-site-wagner/Final/)
 - Ashlyn Lyons [Final Repo Directory](https://github.com/ashlynlyons13/341-final), [live website](https://ashlynlyons13.github.io/341-final/)
 - Emily Griffin [Final Repo Directory](https://github.com/egriffin2/341-final), [Live Website](https://egriffin2.github.io/341-final/)
-
+-Shanelle Parker [Final Repo Directory](https://github.com/shanellerparker/341-FinalWS),[Live Website](file:///Users/ShanelleParker/Documents/341-FinalWS/index.html)
 ## Section 51 (Evans)
 
 - Stu Dent [Final Repo Directory](https://github.com/StuDent/341-final/), [Live Website](https://StuDent.github.io/341-final/)
